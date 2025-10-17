@@ -1,0 +1,1762 @@
+{
+  "nav": {
+    "services": "Servicios",
+    "aboutUs": "Nosotros",
+    "faq": "FAQ",
+    "contact": "Contacto"
+  },
+  "services": {
+    "development": "Desarrollo Web",
+    "design": "Diseño UI/UX",
+    "marketing": "Marketing Digital",
+    "ecommerce": "E-commerce",
+    "automation": "Automatización",
+    "custom": "Soluciones Personalizadas",
+    "development-software": "Desarrollo de Software"
+  },
+  "footer": {
+    "services": "Servicios",
+    "links": "Links",
+    "terms": "Términos",
+    "socialMedia": "Redes Sociales",
+    "home": "Inicio",
+    "about": "Nosotros",
+    "blog": "Blog",
+    "faq": "Preguntas Frecuentes",
+    "contact": "Contacto",
+    "development": "Desarrollo Web",
+    "marketing": "Marketing Digital",
+    "automation": "Automatización",
+    "custom": "Software Personalizado",
+    "privacyPolicy": "Política de Privacidad",
+    "termsOfUse": "Términos de Uso",
+    "cookiePolicy": "Política de Cookies"
+  },
+  "home": {
+    "heroTitle": "Soluciones",
+    "heroTitleHighlight": "Digitales",
+    "heroTitleEnd": "para tu negocio",
+    "heroDescription": "Transformamos ideas en resultados. Desarrollo web, marketing inteligente y automatización que impulsan tu crecimiento.",
+    "heroCTA": "Cuéntanos tu proyecto",
+    "servicesTitle": "Nuestros",
+    "servicesTitleHighlight": "Servicios",
+    "servicesDescription": "Ofrecemos soluciones digitales de alta calidad como empresa de desarrollo de software a medida y empresa de diseño web profesional, además de estrategias como agencia de marketing de rendimiento y agencia de gestión de Google Ads.",
+    "whyChooseTitle": "¿Por qué",
+    "whyChooseTitleHighlight": "elegirnos",
+    "whyChooseTitleEnd": "para tu crecimiento digital?",
+    "whyChooseDescription": "Desde la conceptualización hasta la implementación, desarrollamos una identidad de marcas sólida y memorable que te diferencia de la competencia y conectará con tu público objetivo.",
+    "howWeWork": {
+      "title": "Cómo",
+      "titleHighlight": "Trabajamos"
+    }
+  },
+  "about": {
+    "mission": {
+      "title": "Innovación y Soluciones Digitales para el Éxito de tu Empresa",
+      "paragraph1": "En Molokaih transformamos ideas en soluciones digitales personalizadas que impulsan la productividad, la innovación y el crecimiento sostenible de las empresas.",
+      "paragraph2": "Desarrollamos sitios web profesionales, estrategias de marketing de rendimiento y automatizaciones inteligentes con IA para optimizar procesos y resultados.",
+      "paragraph3": "Nuestro equipo combina tecnología, diseño y marketing para ofrecer estrategias medibles y efectivas.",
+      "paragraph4": "Creemos en la transparencia, la innovación constante y las relaciones de largo plazo basadas en la confianza y los resultados reales.",
+      "statsTitle": "Impulsando la Transformación Digital",
+      "stats": {
+        "foundation": "Fundación",
+        "countries": "Países Activos",
+        "clients": "Clientes Felices"
+      }
+    },
+    "values": {
+      "title": "Valores",
+      "paragraph1": "En Molokaih, nuestros valores guían cada proyecto.",
+      "paragraph2": "Unimos estética, funcionalidad e innovación para crear experiencias digitales que generan resultados reales.",
+      "paragraph3": "Trabajamos con transparencia, comunicación constante y un compromiso genuino con cada cliente.",
+      "paragraph4": "Todo lo que hacemos busca crear valor duradero para tu negocio.",
+      "vision": {
+        "title": "Visión",
+        "text": "Ser la agencia digital líder en innovación tecnológica y marketing inteligente, reconocida por transformar negocios y convertir desafíos complejos en soluciones simples, efectivas y escalables.\n\nAspiramos a ser el socio estratégico preferido de las empresas que buscan destacar y generar impacto real en el mundo digital."
+      },
+      "mission": {
+        "title": "Misión",
+        "text": "Impulsar el crecimiento empresarial mediante soluciones digitales integrales que combinan desarrollo web, marketing basado en datos y automatización inteligente.\n\nNos enfocamos en resultados medibles, relaciones duraderas y una cultura basada en la excelencia, transparencia y éxito compartido."
+      }
+    },
+    "team": {
+      "title": "El Equipo Detrás de Cada Solución",
+      "subtitle": "Somos especialistas en tecnología, estrategia y creatividad, comprometidos a impulsar el crecimiento digital de tu negocio.",
+      "members": {
+        "francisco": {
+          "position": "CEO & Founder",
+          "description": "Impulsa el crecimiento de Molokaih a través de la creatividad, estrategia y propósito, transformando ideas en experiencias digitales que marcan la diferencia."
+        },
+        "montserrat": {
+          "position": "COO",
+          "description": "Organiza, lidera y asegura la excelencia operativa. Coordina equipos con visión estratégica y enfoque en resultados."
+        },
+        "jose": {
+          "position": "Back End Developer",
+          "description": "Lidera proyectos digitales con precisión. Asegura entregas de alta calidad y equipos alineados."
+        },
+        "daniel": {
+          "position": "Ingeniero en Software",
+          "description": "Desarrollador experto en soluciones escalables. Asegura calidad, velocidad y funcionalidad en cada proyecto digital."
+        },
+        "kevin": {
+          "position": "Project Manager",
+          "description": "Combina programación y automatización con inteligencia artificial para escalar negocios digitalmente."
+        },
+        "jonathan": {
+          "position": "LLM & Dev de IA",
+          "description": "Diseña soluciones con IA para automatizar procesos y mejorar la experiencia del cliente."
+        },
+        "luna": {
+          "position": "Diseñadora Gráfica & CM",
+          "description": "Diseña contenido visual impactante y gestiona redes sociales con enfoque estratégico. Creatividad y branding en acción."
+        },
+        "daiana": {
+          "position": "Coordinadora de Marketing",
+          "description": "Gestiona campañas digitales integradas. Alinea contenido, branding y resultados comerciales."
+        },
+        "laura-m": {
+          "position": "Agente Comercial & Setter",
+          "description": "Abre conversaciones clave con potenciales clientes. Primer punto de contacto para nuevos negocios digitales."
+        },
+        "fernanda": {
+          "position": "Setter & Agente Intl.",
+          "description": "Genera oportunidades comerciales con un enfoque humano y efectivo. Enlace clave del crecimiento."
+        },
+        "camila": {
+          "position": "Diseñadora Gráfica",
+          "description": "Crea identidades visuales impactantes y diseños que conectan marcas con su audiencia. Especialista en branding y comunicación visual."
+        },
+        "fernando": {
+          "position": "Dev de automatizaciones",
+          "description": "Especialista en crear sistemas automatizados que optimizan procesos empresariales. Desarrolla soluciones inteligentes para mejorar la eficiencia operativa."
+        },
+        "denise": {
+          "position": "Productora Audiovisual",
+          "description": "Especialista en producción de contenido audiovisual de alta calidad. Crea videos impactantes que comunican mensajes de marca de manera efectiva."
+        },
+        "guillermo": {
+          "position": "Desarrollador Full-Stack",
+          "description": "Especialista en desarrollo completo de aplicaciones web. Domina tanto frontend como backend para crear soluciones digitales integrales y escalables."
+        },
+        "luciana": {
+          "position": "Community Manager",
+          "description": "Especialista en gestión de comunidades digitales y estrategias de engagement. Construye y mantiene relaciones sólidas con audiencias en redes sociales."
+        },
+        "manu": {
+          "position": "Graphic Designer",
+          "description": "Especialista en diseño gráfico y comunicación visual. Crea identidades de marca impactantes y diseños que conectan emocionalmente con las audiencias."
+        },
+        "laura": {
+          "position": "Agente Comercial & Setter",
+          "description": "Abre conversaciones clave con potenciales clientes. Primer punto de contacto para nuevas oportunidades de negocios digitales."
+        },
+        "fernanda": {
+          "position": "Setter & Agente Intl.",
+          "description": "Genera oportunidades comerciales con un enfoque humano y efectivo. Enlace clave del crecimiento."
+        }
+      }
+    }
+  },
+  "contact": {
+    "form": {
+      "title": "Conversemos de tu proyecto",
+      "subtitle": "¿Tienes preguntas sobre nuestros productos/servicios, pedidos o simplemente quieres saludar? Estamos aquí para ayudarte.",
+      "nombre": "Nombre",
+      "apellido": "Apellido",
+      "telefono": "Teléfono",
+      "email": "Email",
+      "empresa": "Empresa",
+      "pais": "País",
+      "mensaje": "Mensaje",
+      "placeholders": {
+        "nombre": "Ingresa tu nombre",
+        "apellido": "Ingresa tu apellido",
+        "telefono": "Ej: +1 234 567 8900",
+        "email": "ejemplo@email.com",
+        "empresa": "Nombre de tu empresa",
+        "pais": "Selecciona tu país",
+        "mensaje": "Cuéntanos sobre tu proyecto o consulta..."
+      },
+      "required": "* Obligatorio",
+      "send": "Enviar Mensaje",
+      "sending": "Enviando mensaje...",
+      "or": "o",
+      "calendlyButton": "Programar llamada",
+      "successTitle": "¡Mensaje enviado con éxito!",
+      "successMessage": "Gracias por contactarnos. Nos pondremos en contacto contigo a la brevedad para ayudarte con tu proyecto.",
+      "errorTitle": "Error al enviar",
+      "errorMessage": "Hubo un problema al enviar tu mensaje. Por favor intenta nuevamente.",
+      "privacyNotice": "🔒 Tu privacidad es nuestra prioridad. Todos tus datos están protegidos con encriptación de nivel empresarial y nunca serán compartidos con terceros. Cumplimos con las normativas internacionales de protección de datos y solo utilizamos tu información para responder a tu consulta."
+    },
+    "info": {
+      "title": "Contáctanos",
+      "subtitle": "¿Tienes preguntas sobre nuestros productos/servicios, pedidos o simplemente quieres saludar? Estamos aquí para ayudarte.",
+      "phone": "Phone",
+      "email": "Email"
+    }
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber",
+    "categories": {
+      "benefits": "Beneficios y Tecnología",
+      "general": "Información general",
+      "process": "Proceso y Soporte"
+    },
+    "items": {
+      "impulso-negocio": {
+        "question": "¿Cómo puede un sitio web impulsar mi negocio?",
+        "answer": "Tener un sitio web ayuda a que más personas descubran tu negocio, facilita que se pongan en contacto contigo y construye confianza y credibilidad. Con un diseño bien estructurado y una promoción efectiva, atraerás más clientes y harás crecer tu negocio exitosamente."
+      },
+      "que-es-seo": {
+        "question": "¿Qué es SEO y por qué mi negocio lo necesita?",
+        "answer": "SEO (Optimización para Motores de Búsqueda) ayuda a que tu sitio web se posicione mejor en los resultados de los motores de búsqueda, aumentando tu visibilidad en línea y atrayendo a más clientes potenciales. Posiciona tu negocio por delante de los competidores, facilitando que los clientes te encuentren y te elijan."
+      },
+      "landing-page": {
+        "question": "¿Cómo puede una página de aterrizaje ayudarme a vender más?",
+        "answer": "Una página de aterrizaje está específicamente diseñada para convertir visitantes en leads o clientes. Destaca claramente un producto o oferta específica, guiando a los usuarios directamente hacia una acción (comprar, registrarse o solicitar información), lo que aumenta directamente tus ventas."
+      },
+      "publicidad-pagada": {
+        "question": "¿Cómo funciona la publicidad pagada y cuánto debería invertir?",
+        "answer": "La publicidad pagada (Google Ads, Facebook Ads, etc.) te permite dirigir tus anuncios a una audiencia específica. El presupuesto depende de tus objetivos, mercado e industria; puedes comenzar con una pequeña inversión y ajustarla según los resultados y el presupuesto asignado. Esto siempre está respaldado por estrategias bien diseñadas y personalizadas para optimizar el rendimiento de la campaña, asegurando que tu inversión genere el mayor impacto posible en tu audiencia y en el crecimiento de tu negocio."
+      },
+      "web-vs-mobile": {
+        "question": "¿Cuál es la diferencia entre una aplicación web y una aplicación móvil?",
+        "answer": "Una aplicación web se ejecuta directamente en tu navegador, ofreciendo accesibilidad instantánea sin instalación. Una aplicación móvil, sin embargo, está específicamente diseñada para ser descargada, proporcionando mejor rendimiento, características únicas y acceso sin conexión. Ambas están optimizadas para todos los dispositivos."
+      },
+      "software-personalizado": {
+        "question": "¿Cuáles son los beneficios del software personalizado y cómo sé si mi negocio lo necesita?",
+        "answer": "Si el software que utilizas actualmente no se alinea con tus procesos de negocio, requiere la integración manual de múltiples herramientas, o si deseas automatizar tareas, una solución de software personalizada puede ser la mejor opción.",
+        "points": [
+          "Adaptabilidad total y accesibilidad para satisfacer las necesidades de tu negocio",
+          "Mayor productividad y eficiencia",
+          "Automatización de procesos para ahorrar tiempo",
+          "Escalabilidad para crecer junto con tu negocio",
+          "Integración con las herramientas que ya utilizas",
+          "Capacitación de usuarios y servicios de soporte"
+        ]
+      },
+      "servicios-molokaih": {
+        "question": "¿Qué servicios ofrece Molokaih?",
+        "answer": "Ofrecemos desarrollo y diseño web, automatización, inteligencia artificial, software a medida, marketing digital, mantenimiento y soporte."
+      },
+      "paises": {
+        "question": "¿En qué países tienen presencia o atienden clientes?",
+        "answer": "Tenemos presencia digital en Norteamérica y Latinoamérica, y atendemos clientes en países como Estados Unidos, Canadá, México, Argentina, Colombia y más."
+      },
+      "tipo-empresas": {
+        "question": "¿A qué tipo de empresas atiende Molokaih?",
+        "answer": "Trabajamos con empresas de todos los tamaños, principalmente en el sector B2B. Apoyamos a emprendedores y negocios de diversos rubros como construcción, retail, servicios profesionales y más."
+      },
+      "idiomas": {
+        "question": "¿En qué idiomas pueden atenderme?",
+        "answer": "Atendemos en inglés, español y portugués."
+      },
+      "servicios-individuales": {
+        "question": "¿Puedo contratar solo un servicio o deben ser paquetes completos?",
+        "answer": "Puedes contratar servicios individuales o paquetes integrales, según las necesidades de tu empresa."
+      },
+      "proceso-trabajo": {
+        "question": "¿Cómo es el proceso de trabajo con Molokaih?",
+        "answer": "Comenzamos con una consultoría para entender tus objetivos, definimos el alcance, gestionamos el proyecto en etapas claras y te mantenemos informado durante todo el proceso."
+      },
+      "mantenimiento": {
+        "question": "¿Ofrecen soporte y mantenimiento después de la entrega?",
+        "answer": "Sí, contamos con planes de mantenimiento y soporte proactivo para asegurar el funcionamiento óptimo de tus plataformas digitales."
+      },
+      "contacto-soporte": {
+        "question": "¿Cómo puedo contactar al equipo de soporte?",
+        "answer": "Puedes comunicarte con nosotros a través de correo electrónico, teléfono, redes sociales o chat en nuestro sitio web."
+      }
+    }
+  },
+  "automation": {
+    "meta": {
+      "title": "Automatización Inteligente | Chatbots y Redes Sociales | Molokaih",
+      "description": "Optimiza procesos, ahorra tiempo y aumenta la eficiencia con soluciones de automatización diseñadas específicamente para tu negocio. Chatbots 24/7 y gestión de redes sociales."
+    },
+    "hero": {
+      "titleBefore": "Automatización",
+      "titleHighlight": "inteligente para impulsar",
+      "titleAfter": "tu negocio",
+      "description": "Optimiza procesos, ahorra tiempo y aumenta la eficiencia con soluciones de automatización diseñadas específicamente para tu negocio.",
+      "btnContact": "Contacto",
+      "btnDemo": "Mostrar demo"
+    },
+    "why": {
+      "title": "Por Qué Elegir",
+      "titleHighlight": "Nuestras Soluciones?",
+      "titleEnd": "",
+      "description": "Ofrecemos soluciones de automatización inteligentes para transformar la interacción con tus clientes y optimizar tus procesos de negocio",
+      "redesSociales": {
+        "title": "Especialistas en estrategias de Redes Sociales",
+        "description": "Nuestro equipo de expertos desarrolla y ejecuta estrategias personalizadas que maximizan tu presencia en redes sociales. Automatizamos publicaciones, análisis de métricas y engagement para que tu marca crezca sin esfuerzo mientras te enfocas en lo que mejor haces."
+      },
+      "chatbots": {
+        "title": "Diseño de chatbots Para tu marca",
+        "description": "Creamos chatbots inteligentes que atienden a tus clientes 24/7, responden preguntas frecuentes, califican leads y generan conversiones. Soluciones conversacionales que mejoran la experiencia del usuario y aumentan tus ventas automáticamente."
+      },
+      "resultados": {
+        "title": "Resultados tangibles desde el Primer día",
+        "description": "Implementamos soluciones que entregan valor inmediato. Desde el primer día verás mejoras en eficiencia, ahorro de tiempo y optimización de recursos. Métricas claras y reportes detallados para que compruebes el impacto real en tu negocio."
+      }
+    },
+    "services": {
+      "publicacionesRedes": {
+        "title": "Publicaciones automatizadas para redes sociales",
+        "description": "Programa y publica contenido en múltiples plataformas de forma automática, optimizando tu presencia digital y ahorrando tiempo valioso en la gestión de redes sociales."
+      },
+      "chatbots247": {
+        "title": "Chatbots inteligentes con atención 24/7",
+        "description": "Ofrece respuestas instantáneas a tus clientes en cualquier momento del día. Nuestros chatbots aprenden y mejoran continuamente para brindar una experiencia excepcional."
+      },
+      "integraciones": {
+        "title": "Integraciones y automatizaciones",
+        "description": "Conecta todas tus herramientas y sistemas en un flujo de trabajo unificado. Automatiza procesos repetitivos y mejora la eficiencia operativa de tu negocio."
+      },
+      "consultasTecnologicas": {
+        "title": "Consultas tecnológicas",
+        "description": "Recibe asesoramiento experto en tecnología y automatización. Te ayudamos a identificar oportunidades de optimización y a implementar las mejores soluciones para tu negocio."
+      }
+    },
+    "assistant": {
+      "title": "El Mejor asistente personalizado para ti",
+      "subtitle": "Elige tu asistente y comienza a chatear",
+      "description": "Descubre algunos de los proyectos que transformaron ideas en soluciones de software funcionales y escalables",
+      "variant2": {
+        "title": "Hola, Curioso",
+        "subtitle": "Descubre como nuestros Bots te ayudan"
+      }
+    },
+    "notebook": {
+      "title": "Donde la eficiencia se vuelve automática"
+    },
+    "chatbot": {
+      "hotel": {
+        "name": "Asistente virtual del restaurante Maple & Grill, diseñado para responder sobre consultas menu y eventos",
+        "greeting": "¡Hola! Soy tu asistente de hotel. ¿En qué puedo ayudarte hoy?"
+      },
+      "restaurant": {
+        "name": "Asistente virtual del Hotel Maple Leaf Lodge, creado para atender consultas sobre habitaciones, servicios, spa y eventos",
+        "greeting": "¡Bienvenido! ¿Te gustaría hacer una reserva o conocer nuestro menú?"
+      },
+      "painting": {
+        "name": "Asistente virtual de la empresa de pintura profesional, enfocado en brindar información sobre pintura residencial, comercial e industrial",
+        "greeting": "Hola, ¿necesitas un presupuesto de pintura?"
+      },
+      "flooring": {
+        "name": "Asistente virtual especializado en consultas de acabados de pisos residenciales, comerciales e industriales",
+        "greeting": "¡Hola! Te ayudo a encontrar el piso perfecto para tu espacio."
+      },
+      "available": "Disponible",
+      "clearChat": "Limpiar chat",
+      "placeholder": "Escribe tu mensaje...",
+      "demoResponse": "Gracias por tu mensaje. Este es un demo, pero en producción responderíamos con IA."
+    },
+    "faq": {
+      "title": "",
+      "titleHighlight": "Preguntas",
+      "titleEnd": " Frecuentes",
+      "items": {
+        "faq1": {
+          "question": "¿Qué tareas de redes sociales se pueden automatizar?",
+          "answer": "Con nuestras soluciones puedes programar publicaciones, gestionar mensajes directos, responder comentarios, actualizar historias e incluso lanzar campañas publicitarias en Instagram, WhatsApp y Facebook. Esto te permite mantener una presencia constante sin depender de la gestión manual diaria."
+        },
+        "faq2": {
+          "question": "¿En qué plataformas funcionan los chatbots?",
+          "answer": "Los chatbots que desarrollamos se integran de forma nativa con WhatsApp, Facebook Messenger e Instagram Direct. De esta forma, tus clientes reciben respuestas rápidas y coherentes en cualquiera de los canales donde interactúan contigo."
+        },
+        "faq3": {
+          "question": "¿Necesito conocimientos técnicos para utilizarlos?",
+          "answer": "No necesitas experiencia previa ni conocimientos de programación. Nosotros nos encargamos de diseñar y configurar las automatizaciones para que sean intuitivas y fáciles de usar. Así puedes enfocarte en tu negocio mientras la tecnología trabaja para ti."
+        },
+        "faq4": {
+          "question": "¿Se pueden integrar con mis herramientas actuales?",
+          "answer": "Sí, nuestras automatizaciones se conectan con sistemas CRM, plataformas de email marketing y herramientas de analítica. Esto asegura un ecosistema digital unificado, donde todos tus datos fluyen en un mismo entorno y facilitan la toma de decisiones estratégicas."
+        },
+        "faq5": {
+          "question": "¿Cómo mejoran las automatizaciones el engagement con los clientes?",
+          "answer": "Los bots responden en segundos y ofrecen atención personalizada, lo que aumenta la satisfacción de tus clientes. Además, las campañas automatizadas entregan mensajes relevantes y oportunos, generando más interacción y fortaleciendo la relación con tu comunidad."
+        },
+        "faq6": {
+          "question": "¿Qué nivel de seguridad tienen los datos y conversaciones?",
+          "answer": "La seguridad es una prioridad. Implementamos encriptación avanzada y protocolos de protección de datos para resguardar tanto tu información como la de tus clientes. Cumplimos con las mejores prácticas en ciberseguridad para que operes con total confianza."
+        },
+        "faq7": {
+          "question": "¿Puedo realizar cambios o ajustes en las automatizaciones?",
+          "answer": "Claro que sí. Ofrecemos soporte continuo y flexibilidad total para modificar respuestas, flujos o integraciones. A medida que evoluciona tu estrategia digital, adaptamos las automatizaciones para que siempre estén alineadas con tus objetivos de negocio."
+        }
+      }
+    }
+  },
+  "development": {
+    "hero": {
+      "titleBefore": "Soluciones Web",
+      "titleHighlight": "de Alto Rendimiento",
+      "titleAfter": "que Impulsan el Crecimiento",
+      "description": "Sitios web rápidos, optimizados para conversiones y posicionamiento. Diseñados para convertir visitantes en clientes.",
+      "btnServices": "Servicios",
+      "btnContact": "Contacto"
+    },
+    "services": {
+      "title": "Nuestros",
+      "titleHighlight": "Servicios",
+      "titleEnd": "de Diseño Web",
+      "description": "Desde sitios web para pequeñas empresas hasta complejas tiendas online, ofrecemos una amplia gama de servicios de diseño web alineados con tus objetivos.",
+      "corporate": {
+        "title": "Sitios Corporativos",
+        "description": "Sitios web profesionales que reflejan la solidez y valores de tu empresa, optimizados para generar confianza, captar leads y posicionar tu marca como líder en tu industria."
+      },
+      "ecommerce": {
+        "title": "Plataforma de Ecommerce",
+        "description": "Tiendas online completas con pasarelas de pago integradas, gestión de inventario, carrito optimizado y experiencia de compra fluida para maximizar tus ventas en línea."
+      },
+      "landing": {
+        "title": "Landing Pages",
+        "description": "Páginas de aterrizaje diseñadas específicamente para convertir visitantes en clientes, con llamadas a la acción estratégicas, diseño persuasivo y optimización continua para máximo ROI."
+      },
+      "redesign": {
+        "title": "Rediseño de Sitios Web",
+        "description": "Transformamos sitios web obsoletos en plataformas modernas, rápidas y optimizadas, manteniendo tu contenido valioso mientras mejoramos diseño, SEO y experiencia de usuario."
+      }
+    },
+    "why": {
+      "title": "Por qué",
+      "titleHighlight": "Importa",
+      "titleEnd": "un Sitio Web Moderno",
+      "description": "En el mundo digital de hoy, un sitio web es más que presencia en línea, es una herramienta de negocio. Un sitio bien diseñado aumenta la visibilidad y capta clientes.",
+      "responsive": {
+        "title": "Diseño Responsivo y Centrado",
+        "description": "Tu sitio se adapta perfectamente a cualquier dispositivo, desde móviles hasta pantallas grandes, garantizando una experiencia de usuario óptima sin importar cómo te visiten tus clientes."
+      },
+      "seo": {
+        "title": "SEO y Rendimiento Listo",
+        "description": "Optimizado desde el código hasta el contenido para posicionar en los primeros lugares de Google, con carga ultrarrápida que mejora conversiones y satisface a motores de búsqueda."
+      },
+      "branding": {
+        "title": "Branding a Través del Diseño",
+        "description": "Cada elemento visual cuenta tu historia de marca, desde los colores hasta las animaciones, creando una identidad digital memorable que conecta emocionalmente con tu audiencia."
+      }
+    },
+    "whyChoose": {
+      "title": "Por qué elegir",
+      "titleHighlight": "Molokaih",
+      "titleEnd": "para tu proyecto web",
+      "description": "Somos una agencia de gestión de Google Ads y marketing de rendimiento que combina estrategia, creatividad y tecnología para ofrecer resultados reales y sostenibles.",
+      "datos": {
+        "title": "Decisiones Basadas en Datos",
+        "description": "Cada elemento de diseño y funcionalidad se respalda con análisis de datos reales, métricas de usuarios y mejores prácticas probadas para garantizar resultados medibles."
+      },
+      "seoPerformance": {
+        "title": "SEO y Rendimiento Listo",
+        "description": "Tu sitio web nace optimizado para motores de búsqueda y velocidad de carga, garantizando visibilidad en Google y una experiencia de usuario excepcional desde el día uno."
+      },
+      "branding": {
+        "title": "Branding a Través del Diseño",
+        "description": "Transformamos tu identidad de marca en una experiencia digital coherente y memorable que conecta emocionalmente con tu audiencia y te diferencia de la competencia."
+      }
+    },
+    "projects": {
+      "title": "Todo en una Sola Suite",
+      "titleHighlight": "Creativa",
+      "description": "Descubre algunos de los proyectos que transforman ideas en soluciones web funcionales y escalables."
+    },
+    "pricing": {
+      "title": "Contamos con Nuestros",
+      "titleHighlight": "Paquetes",
+      "titleEnd": "Especiales",
+      "description": "Soluciones digitales completas adaptadas a cada etapa de tu negocio.",
+      "categories": {
+        "web-development": {
+          "title": "Desarrollo Web",
+          "description": "Sitios web profesionales diseñados para convertir visitantes en clientes.",
+          "period": "Pago Único",
+          "plans": {
+            "simple-kit": {
+              "name": "Simple Kit",
+              "idealFor": "Emprendedores y pequeñas empresas que necesitan una presencia web profesional y funcional.",
+              "features": [
+                "Hasta 5 secciones",
+                "Diseño responsivo",
+                "Formulario de contacto",
+                "Estructura SEO",
+                "Integración de redes sociales",
+                "Certificado SSL",
+                "5 cuentas de correo"
+              ]
+            },
+            "professional-kit": {
+              "name": "Professional Kit",
+              "idealFor": "Empresas en crecimiento que buscan una web más robusta con mejores herramientas de contacto y SEO.",
+              "features": [
+                "Hasta 8 secciones",
+                "Diseño responsivo",
+                "Formulario AVANZADO de contacto",
+                "Configuración de SEO con 5 palabras clave",
+                "Integración de redes sociales",
+                "Certificado SSL",
+                "8 cuentas de correo"
+              ]
+            },
+            "ultimate-kit": {
+              "name": "Ultimate Kit",
+              "idealFor": "Empresas consolidadas que requieren una web completa, con SEO avanzado, hosting y dominio incluidos para el primer año.",
+              "features": [
+                "Hasta 10 secciones",
+                "Diseño responsivo",
+                "Formulario AVANZADO de contacto",
+                "Configuración SEO con 10 palabras clave",
+                "Integración de redes sociales",
+                "Certificado SSL",
+                "Cuentas de correo ILIMITADAS",
+                "1 año de hosting",
+                "1 año de dominio"
+              ]
+            }
+          }
+        },
+        "web-maintenance": {
+          "title": "Mantenimiento Web",
+          "description": "Mantén tu sitio web seguro, actualizado y funcionando perfectamente.",
+          "period": "Anual",
+          "plans": {
+            "care-basic": {
+              "name": "Care Plan Basic",
+              "idealFor": "Pequeños negocios con sitios web básicos que requieren mantenimiento esencial de seguridad y hosting.",
+              "features": [
+                "Dominio y Hosting (renovación por 1 año)",
+                "Certificado SSL – Seguridad y confianza (renovación por 1 año)",
+                "5GB de capacidad",
+                "Monitoreo y actualizaciones básicas del sitio",
+                "Mantenimiento del certificado SSL",
+                "Soporte técnico"
+              ]
+            },
+            "care-plus": {
+              "name": "Care Plan Plus",
+              "idealFor": "Empresas con sitios web que necesitan actualizaciones periódicas de contenido y soporte técnico prioritario.",
+              "features": [
+                "Dominio y Hosting (renovación por 1 año)",
+                "Certificado SSL – Seguridad y confianza (renovación por 1 año)",
+                " 10GB de capacidad",
+                " Todo lo del plan Simple Kit",
+                " Monitoreo de uptime (alertas si el sitio cae)",
+                " 2 actualizaciones menores de contenido (texto o imágenes)",
+                " Optimización de velocidad y rendimiento",
+                " Soporte técnico prioritario por email y chat"
+              ]
+            },
+            "care-pro": {
+              "name": "Care Plan Pro",
+              "idealFor": "Empresas con sitios web complejos que requieren seguridad avanzada, actualizaciones frecuentes y soporte garantizado.",
+              "features": [
+                "Dominio y Hosting (renovación por 1 año)",
+                "Certificado SSL – Seguridad y confianza (renovación por 1 año)",
+                "15GB de capacidad",
+                " Todo lo del plan Professional Kit",
+                " Mantenimiento de plugins y actualizaciones",
+                " Seguridad avanzada y protección contra ataques",
+                " 4 actualizaciones de contenido (pequeños textos, imágenes, o cambios de diseño)",
+                " Soporte técnico con tiempo de respuesta garantizado de 24h"
+              ]
+            }
+          }
+        },
+        "ecommerce": {
+          "title": "Ecommerce",
+          "description": "Tiendas online completas para vender tus productos en línea.",
+          "period": "Pago Único",
+          "plans": {
+            "launch-store": {
+              "name": "Launch Store",
+              "idealFor": "Emprendedores que desean lanzar su primera tienda online con un catálogo básico de productos.",
+              "features": [
+                "Hasta 5 secciones",
+                "Diseño responsivo",
+                "HASTA 50 PRODUCTOS",
+                "DISEÑO DE CATÁLOGO DE PRODUCTOS",
+                "Hasta 3 categorías de productos",
+                "Carrito de compras mini",
+                "Pasarela de pago básica",
+                "Integración con redes sociales",
+                "Formulario de contacto básico",
+                "Búsqueda y filtros de productos",
+                "1 banner promocional",
+                "Configuración de SEO: 5 palabras clave",
+                "Despliegue completo del sitio",
+                "30 días de soporte posterior"
+              ]
+            },
+            "business-store": {
+              "name": "Business Store",
+              "idealFor": "Negocios establecidos que necesitan una tienda online robusta con mayor capacidad de productos y funcionalidades avanzadas.",
+              "features": [
+                "Hasta 8 secciones",
+                "Diseño responsivo",
+                "HASTA 85 PRODUCTOS",
+                "DISEÑO DE CATÁLOGO DE PRODUCTOS optimizado",
+                "Hasta 6 categorías de productos",
+                "Carrito de compras completo",
+                "Pasarela de pago",
+                "Integración con redes sociales",
+                "Formulario de contacto",
+                "Búsqueda y filtros de productos",
+                "2 banner promocionales",
+                "Configuración SEO: 10 palabras clave",
+                "Despliegue completo del sitio",
+                "30 días de soporte posterior",
+                "Ordenamiento de productos personalizado"
+              ]
+            },
+            "full-commerce": {
+              "name": "Full Commerce",
+              "idealFor": "Empresas que requieren un ecommerce completo con alta capacidad de productos, reseñas, cupones y hosting incluido.",
+              "features": [
+                "Hasta 10 secciones",
+                "Diseño responsivo",
+                "HASTA 150 PRODUCTOS",
+                "DISEÑO DE CATÁLOGO DE PRODUCTOS optimizado",
+                "Hasta 10 categorías de productos",
+                "Carrito de compras completo",
+                "Pasarela de pago",
+                "Integración con redes sociales",
+                "Formulario de contacto",
+                "Búsqueda y filtros de productos",
+                "4 banner promocionales",
+                "Configuración de SEO: 20 palabras clave",
+                "Despliegue completo del sitio",
+                "30 días de soporte posterior",
+                "Ordenamiento de productos personalizado",
+                "Ofertas de productos (cupones, descuentos, etc.)",
+                "VALORACIÓN Y RESEÑA DE PRODUCTOS",
+                "1 AÑO DE HOSTING",
+                "1 AÑO DE DOMINIO"
+              ]
+            }
+          }
+        },
+        "ecommerce-maintenance": {
+          "title": "Mantenimiento Ecommerce",
+          "description": "Mantén tu tienda online funcionando sin problemas.",
+          "period": "Anual",
+          "plans": {
+            "ecare-basic": {
+              "name": "E-Care Basic",
+              "idealFor": "Tiendas online pequeñas que necesitan mantenimiento básico de hosting, dominio y seguridad.",
+              "features": [
+                "Dominio y Hosting (renovación por 1 año)",
+                "Certificado SSL – Seguridad y confianza (renovación por 1 año)",
+                " 10GB de capacidad",
+                " Monitoreo y actualizaciones básicas del sitio",
+                " Mantenimiento del certificado SSL",
+                " Soporte técnico básico"
+              ]
+            },
+            "ecare-plus": {
+              "name": "E-Care Plus",
+              "idealFor": "Ecommerce en crecimiento que necesitan actualizaciones de contenido y optimización de rendimiento constante.",
+              "features": [
+                "Dominio y Hosting (renovación por 1 año)",
+                "Certificado SSL – Seguridad y confianza (renovación por 1 año)",
+                "15GB de capacidad",
+                " Todo lo del plan Simple Kit",
+                " Monitoreo de uptime (alertas si el sitio cae)",
+                " 3 actualizaciones menores de contenido (texto o imágenes)",
+                " Optimización de velocidad y rendimiento",
+                " Soporte técnico prioritario por email y chat"
+              ]
+            },
+            "ecare-pro": {
+              "name": "E-Care Pro",
+              "idealFor": "Tiendas online con alto tráfico que requieren seguridad avanzada, actualizaciones frecuentes y soporte garantizado 24h.",
+              "features": [
+                "Dominio y Hosting (renovación por 1 año)",
+                "Certificado SSL – Seguridad y confianza (renovación por 1 año)",
+                "15GB de capacidad",
+                " Todo lo del plan Professional Kit",
+                " Mantenimiento de plugins y actualizaciones",
+                " Seguridad avanzada y protección contra ataques",
+                " 4 actualizaciones de contenido (pequeños textos, imágenes, o cambios de diseño)",
+                " Soporte técnico con tiempo de respuesta garantizado de 24h"
+              ]
+            }
+          }
+        },
+        "social-media": {
+          "title": "Gestión de Redes Sociales",
+          "description": "Gestión profesional de tus redes sociales para hacer crecer tu marca.",
+          "period": "Mensual",
+          "plans": {
+            "social-start": {
+              "name": "Social Start",
+              "setupFee": "Setup Fee: $199 / Pago Único",
+              "idealFor": "Emprendedores y pequeños negocios que están comenzando su presencia en redes sociales y necesitan contenido consistente.",
+              "features": [
+                " Número de plataformas: 2",
+                " Plataformas incluidas: Instagram, Facebook, LinkedIn o Twitter",
+                " Publicaciones estáticas o animadas: 7 por mes",
+                " Historias por plataforma: 4 por mes",
+                " Auditoría de redes sociales",
+                " Gestión mensual de redes sociales",
+                " Calendario mensual de contenido",
+                " Creación de contenido mensual",
+                " Redacción de textos para redes sociales mensual (copywriting)",
+                " Carga de contenido en redes sociales",
+                " Estrategia mensual de marketing personalizada"
+              ]
+            },
+            "social-pro": {
+              "name": "Social Pro",
+              "setupFee": "Setup Fee: $299 / Pago Único",
+              "idealFor": "Empresas establecidas que buscan aumentar su engagement y construir una comunidad activa en redes sociales.",
+              "features": [
+                " Número de plataformas: 2",
+                " Plataformas incluidas: Instagram, Facebook, LinkedIn o Twitter",
+                " Publicaciones estáticas o animadas: 10 por mes",
+                " Historias por plataforma: 18 por mes",
+                " Gestión de comunidad: Interacción con otras páginas (2 horas al mes)",
+                " Auditoría de redes sociales",
+                " Gestión mensual de redes sociales",
+                " Calendario mensual de contenido",
+                " Creación mensual de contenido",
+                " Redacción mensual de textos para redes sociales (copywriting)",
+                " Carga de contenido en redes sociales",
+                " Optimización de perfiles sociales",
+                " Estrategia de marketing mensual personalizada",
+                " Gestor de cuenta designado"
+              ]
+            },
+            "social-max": {
+              "name": "Social Max",
+              "setupFee": "Setup Fee: $399 / Pago Único",
+              "idealFor": "Marcas que requieren una presencia dominante en redes sociales con contenido audiovisual de alta calidad y campañas publicitarias incluidas.",
+              "features": [
+                " Número de plataformas: 3",
+                " Plataformas incluidas: Instagram, Facebook, LinkedIn o Twitter",
+                " Publicaciones estáticas o animadas: 16 por mes",
+                " Historias por plataforma: 28 por mes",
+                " 4 reels / videos editados",
+                " Incluye una pauta 1 campaña redes sociales (configuración, diseño y publicación), la inversión de publicidad es pagada por el cliente",
+                " Gestión de comunidad: Interacción con otras páginas (4 horas al mes)",
+                " Auditoría de redes sociales",
+                " Gestión mensual de redes sociales",
+                " Calendario mensual de contenido",
+                " Creación mensual de contenido",
+                " Redacción mensual de textos para redes sociales (copywriting)",
+                " Carga de contenido en redes sociales",
+                " Optimización de perfiles sociales",
+                " Gestor de cuenta designado"
+              ]
+            }
+          }
+        },
+        "paid-ads": {
+          "title": "Publicidad Pagada - META ADS",
+          "description": "Campañas profesionales de publicidad en Meta (Facebook e Instagram).",
+          "period": "Mensual",
+          "plans": {
+            "ads-essential": {
+              "name": "Ads Essential",
+              "setupFee": "Setup Fee: $459 / Pago Único",
+              "idealFor": "Inversión en Ads menor a $2,000 USD/mes (pagada directamente a las plataformas)",
+              "features": [
+                " 1 Plataforma de Publicidad (Facebook, Instagram)",
+                " Configuración de cuenta publicitaria en Facebook o Instagram",
+                " 1 campaña Meta Ads",
+                " 3 anuncios configurados",
+                " Estrategia mensual de campañas",
+                " Reporte mensual de métricas",
+                " Configuración de objetivos y audiencias",
+                " Configuración demográfica",
+                " Configuración y monitoreo del presupuesto",
+                " Verificación de elegibilidad y aprobación de anuncios",
+                " Análisis de estadísticas de tráfico"
+              ]
+            },
+            "ads-growth": {
+              "name": "Ads Growth",
+              "setupFee": "Setup Fee: $659 / Pago Único",
+              "idealFor": "Inversión en Ads menor a $5,000 USD/mes (pagada directamente a las plataformas)",
+              "features": [
+                " 1 Plataforma de Publicidad (Facebook, Instagram)",
+                " Configuración de cuenta publicitaria en Facebook o Instagram",
+                " 3 campañas Meta Ads",
+                " 5 anuncios configurados",
+                " Estrategia mensual de campañas",
+                " Reporte mensual de métricas",
+                " Configuración de objetivos y audiencias",
+                " Configuración demográfica",
+                " Configuración y monitoreo del presupuesto",
+                " Verificación de elegibilidad y aprobación de anuncios",
+                " Análisis de estadísticas de tráfico"
+              ]
+            },
+            "ads-premium": {
+              "name": "Ads Premium",
+              "setupFee": "Setup Fee: $859 / Pago Único",
+              "idealFor": "Inversión en Ads menor a $10,000 USD/mes (pagada directamente a las plataformas)",
+              "features": [
+                " 1 Plataforma de Publicidad (Facebook, Instagram)",
+                " Configuración de cuenta publicitaria en Facebook o Instagram",
+                " Campañas ilimitadas en Meta Ads",
+                " Edición y producción de 1 reel para pauta",
+                " Optimización diaria",
+                " Estrategia mensual de campañas",
+                " Reporte mensual de métricas",
+                " Configuración avanzada de objetivos y audiencias",
+                " Configuración demográfica",
+                " Configuración y monitoreo del presupuesto",
+                " Verificación de elegibilidad y aprobación de anuncios",
+                " Análisis de estadísticas de tráfico"
+              ]
+            }
+          }
+        },
+        "seo": {
+          "title": "SEO - Posicionamiento en Google",
+          "description": "Posiciona tu sitio web en los primeros resultados de Google.",
+          "period": "Mensual",
+          "plans": {
+            "seo-essential": {
+              "name": "SEO Essential",
+              "setupFee": "Setup Fee: $629 / Pago Único",
+              "idealFor": "Negocios que desean comenzar a posicionarse en Google con una estrategia SEO sólida y palabras clave optimizadas.",
+              "features": [
+                "Auditoría Inicial",
+                "50 Palabras clave",
+                "Estructura web optimizada para SEO",
+                "Estrategia mensual de posicionamiento sólido",
+                "Configuración de Google Mi Negocio (GMB)",
+                "Reporte de métricas mensual",
+                "Construcción estratégica de enlaces"
+              ]
+            },
+            "seo-advanced": {
+              "name": "SEO Advanced",
+              "setupFee": "Setup Fee: $529 / Pago Único",
+              "idealFor": "Empresas competitivas que buscan dominar su nicho con contenido de blog mensual y estrategia SEO agresiva.",
+              "features": [
+                "Auditoría Inicial",
+                "85 Palabras clave",
+                "10 Blogs mensuales en web",
+                "Estructura web optimizada para SEO",
+                "Estrategia mensual de posicionamiento sólido",
+                "Configuración de Google Mi Negocio (GMB)",
+                "Reporte de métricas mensual",
+                "Construcción estratégica de enlaces"
+              ]
+            }
+          }
+        },
+        "ecosystem": {
+          "title": "Paquetes de Ecosistemas Digitales",
+          "description": "Soluciones integrales para tu presencia digital completa.",
+          "period": "Mensual",
+          "plans": {
+            "full-digital": {
+              "name": "Full Digital",
+              "setupFee": "Setup Fee: $199 / Pago Único",
+              "idealFor": "Emprendedores y pequeñas marcas que necesitan una presencia digital sólida y automatizada.",
+              "features": [
+                " Sitio Web:",
+                "1 Landing Page",
+                "Dominio y hosting incluidos por 1 año",
+                "Cuentas de correo ilimitadas",
+                "Integración con herramientas externas (RRSS, email, CRM)",
+                " Redes Sociales:",
+                "Hasta 2 perfiles (Instagram, Facebook y LinkedIn)",
+                "18 publicaciones/historias mensuales",
+                "Copywriting, hashtags y estrategia editorial",
+                "Diseño de plantillas personalizadas",
+                "Automatizaciones:",
+                "3 Agentes de IA (WhatsApp, Instagram, Facebook o Telegram)",
+                "Respuesta automática de bienvenida + horarios + FAQ",
+                "Extras sin costo:",
+                "Brand Kit completo (diseño de logo, tipografías)",
+                "Setup redes sociales",
+                "Reporte mensual con métricas y estrategia"
+              ]
+            },
+            "automate-ecommerce": {
+              "name": "Automate Ecommerce",
+              "setupFee": "Setup Fee: $299 / Pago Único",
+              "idealFor": "Negocios que desean vender en línea con una tienda funcional, automatizar procesos de atención al cliente y gestionar sus redes con una estrategia de contenido integral.",
+              "features": [
+                " E-Commerce:",
+                "E-commerce hasta 25 productos",
+                "Carrito, checkout e integración de pagos",
+                "Dominio y hosting incluidos por 1 año",
+                "Cuentas de correo ilimitadas",
+                "Integración con herramientas externas (RRSS, email, CRM)",
+                " Redes Sociales:",
+                "Hasta 2 perfiles (Instagram, Facebook y LinkedIn)",
+                "18 publicaciones/historias mensuales",
+                "Copywriting, hashtags y estrategia editorial",
+                "Diseño de plantillas personalizadas",
+                "Automatizaciones:",
+                "2 Agentes de IA (WhatsApp, Instagram, Facebook o Telegram)",
+                "1 Agente de IA para gestión de tickets",
+                "Envío de catálogo",
+                "Respuesta automática de bienvenida + horarios + FAQ",
+                "Extras sin costo:",
+                "Brand Kit completo (diseño de logo, tipografías)",
+                "Setup redes sociales",
+                "Reporte mensual con métricas y estrategia"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "faq": {
+      "title": "",
+      "titleHighlight": "Preguntas",
+      "titleEnd": " Frecuentes",
+      "items": {
+        "tiempo-desarrollo": {
+          "question": "¿Cuánto tiempo tarda el desarrollo de un sitio web profesional?",
+          "answer": "El tiempo varía según la complejidad del proyecto. Una landing page simple puede estar lista en 2-3 semanas, un sitio corporativo de 5-10 páginas toma entre 4-6 semanas, y una tienda online completa puede requerir 8-12 semanas. Incluimos fases de diseño, desarrollo, revisiones y optimización. Te entregamos un cronograma detallado desde el inicio para que sepas exactamente qué esperar en cada etapa."
+        },
+        "costo-mantenimiento": {
+          "question": "¿Necesito pagar mantenimiento mensual para mi sitio web?",
+          "answer": "Depende de tus necesidades. El hosting y dominio tienen costos anuales estándar ($100-300 USD/año). El mantenimiento técnico (actualizaciones de seguridad, plugins, backups) es opcional pero recomendado ($50-150 USD/mes). Si tu sitio requiere actualizaciones frecuentes de contenido, cambios de diseño o soporte prioritario, ofrecemos planes de mantenimiento que incluyen estos servicios más horas de desarrollo mensuales."
+        },
+        "cms-editar": {
+          "question": "¿Podré editar el contenido de mi sitio yo mismo después de entregado?",
+          "answer": "Absolutamente. Todos nuestros sitios incluyen un panel de administración intuitivo (CMS) donde puedes editar textos, agregar imágenes, crear páginas nuevas y actualizar contenido sin necesidad de programar. Además, te capacitamos en una sesión de 1-2 horas para que domines todas las funciones. Para cambios de diseño o estructura más complejos, siempre puedes contar con nuestro soporte técnico."
+        },
+        "responsive-mobile": {
+          "question": "¿El sitio web se verá bien en celulares y tablets?",
+          "answer": "Sí, diseñamos con enfoque mobile-first. Esto significa que tu sitio se adapta perfectamente a cualquier dispositivo (celular, tablet, laptop, desktop) sin perder funcionalidad ni estética. Más del 70% de usuarios navegan desde móviles, por eso optimizamos especialmente la experiencia mobile: velocidad de carga, navegación táctil, botones accesibles y contenido bien distribuido. Probamos en múltiples dispositivos antes de entregar."
+        },
+        "seo-posicionamiento": {
+          "question": "¿Mi sitio web aparecerá en Google automáticamente?",
+          "answer": "Sí, pero posicionar bien requiere trabajo continuo. Entregamos tu sitio con SEO técnico optimizado: código limpio, velocidad rápida, sitemap, meta tags, y estructura correcta. Esto da las bases para que Google te indexe. Sin embargo, aparecer en primeros resultados requiere estrategia de contenido, keywords research, link building y optimización continua. Ofrecemos servicios de SEO mensual si buscas posicionamiento competitivo en tu industria."
+        }
+      }
+    }
+  },
+  "marketing": {
+    "hero": {
+      "titleBefore": "Agencia de",
+      "titleHighlight": "Gestiones de Google Ads",
+      "titleAfter": "y Marketing de Rendimiento",
+      "description": "Impulsamos tu presencia digital con campañas estratégicas en Google Ads, posicionamiento SEO y redes sociales para maximizar tu alcance y resultados.",
+      "btnPortfolio": "Portfolio",
+      "btnServices": "Servicios"
+    },
+    "intro": {
+      "title": "Hacemos",
+      "titleHighlight": "crecer",
+      "titleEnd": "tu presencia digital",
+      "description": "Estrategias integrales para conectar con tu audiencia, convertir clientes y escalar tu negocio a través de marketing de rendimiento y gestión experta de Google Ads."
+    },
+    "portfolio": {
+      "title": "Historias de",
+      "titleHighlight": "Éxito",
+      "titleEnd": "en Marketing de Rendimiento",
+      "categories": {
+        "social": "Redes Sociales",
+        "brandkit": "Diseño de marca",
+        "reels": "Reels"
+      }
+    },
+    "services": {
+      "community-manager": {
+        "title": "Community Manager",
+        "description": "Gestión profesional de tus redes sociales, creación de contenido estratégico y construcción de comunidad para fortalecer tu presencia digital y conectar con tu audiencia de manera auténtica."
+      },
+      "marketing-digital": {
+        "title": "Marketing Digital",
+        "description": "Estrategias integrales de marketing digital para aumentar tu visibilidad online, generar leads cualificados y convertir visitantes en clientes mediante campañas personalizadas y basadas en datos."
+      },
+      "diseno-grafico": {
+        "title": "Diseño Gráfico",
+        "description": "Creación de identidad visual única y memorable para tu marca, desde logos hasta material publicitario completo, con diseños profesionales que comunican tus valores y destacan en el mercado."
+      },
+      "seo": {
+        "title": "SEO Posicionamiento Orgánico",
+        "description": "Optimización estratégica de tu sitio web para alcanzar las primeras posiciones en Google de forma orgánica, aumentando el tráfico cualificado y mejorando tu visibilidad sin depender de publicidad pagada."
+      },
+      "audiovisual": {
+        "title": "Diseño Audiovisual",
+        "description": "Producción de contenido audiovisual de alto impacto, desde videos promocionales hasta reels para redes sociales, que capturan la atención de tu audiencia y cuentan tu historia de forma memorable."
+      },
+      "meta-ads": {
+        "title": "Publicidad en Meta Ads",
+        "description": "Campañas publicitarias optimizadas en Facebook e Instagram para maximizar tu alcance, engagement y conversiones, con segmentación precisa y gestión experta de presupuesto para obtener el mejor ROI."
+      },
+      "google-ads": {
+        "title": "Publicidad en Google Ads",
+        "description": "Gestión profesional de campañas en Google Ads para aparecer en los primeros resultados cuando tus clientes te buscan, con optimización continua para reducir costos y aumentar conversiones."
+      }
+    },
+    "whyChoose": {
+      "title": "Por qué elegir",
+      "titleHighlight": "Molokaih",
+      "titleEnd": "",
+      "description": "Somos una agencia de gestión de Google Ads y marketing de rendimiento que combina estrategia, creatividad y tecnología para ofrecer resultados reales y sostenibles.",
+      "estrategia": {
+        "title": "Estrategias Personalizadas",
+        "description": "Desarrollamos planes de marketing únicos adaptados a tu industria, objetivos y audiencia, maximizando el retorno de inversión con tácticas probadas y optimizadas."
+      },
+      "resultados": {
+        "title": "Resultados Medibles",
+        "description": "Seguimiento en tiempo real de todas tus métricas importantes con reportes claros y transparentes que demuestran el impacto real de cada acción."
+      },
+      "contenido": {
+        "title": "Contenidos que Conecten",
+        "description": "Creación de contenido auténtico y relevante que resuena con tu audiencia, generando engagement genuino y construyendo relaciones duraderas."
+      },
+      "ia": {
+        "title": "Automatización con IA",
+        "description": "Implementación de inteligencia artificial para optimizar procesos, segmentar audiencias y personalizar mensajes a escala sin perder el toque humano."
+      },
+      "equipo": {
+        "title": "Equipo Multidisciplinario",
+        "description": "Profesionales especializados en cada área del marketing digital trabajando en conjunto para ofrecer soluciones integrales y completas."
+      },
+      "todo-en-uno": {
+        "title": "Todo en un Solo Lugar",
+        "description": "Gestión centralizada de todas tus necesidades de marketing digital, desde estrategia hasta ejecución, con un único punto de contacto."
+      }
+    },
+    "pricing": {
+      "title": "Nuestros Servicios de",
+      "titleHighlight": "Marketing Digital",
+      "titleEnd": "",
+      "description": "Soluciones completas de marketing digital para hacer crecer tu negocio.",
+      "categories": {
+        "social-media": {
+          "title": "Gestión de Redes Sociales",
+          "description": "Gestión profesional de tus redes sociales para hacer crecer tu marca.",
+          "period": "Mensual",
+          "plans": {
+            "social-start": {
+              "name": "Social Start",
+              "setupFee": "Setup Fee: $199 / Pago Único",
+              "idealFor": "Emprendedores y pequeños negocios que están comenzando su presencia en redes sociales y necesitan contenido consistente.",
+              "features": [
+                " Número de plataformas: 2",
+                " Plataformas incluidas: Instagram, Facebook, LinkedIn o Twitter",
+                " Publicaciones estáticas o animadas: 7 por mes",
+                " Historias por plataforma: 4 por mes",
+                " Auditoría de redes sociales",
+                " Gestión mensual de redes sociales",
+                " Calendario mensual de contenido",
+                " Creación de contenido mensual",
+                " Redacción de textos para redes sociales mensual (copywriting)",
+                " Carga de contenido en redes sociales",
+                " Estrategia mensual de marketing personalizada"
+              ]
+            },
+            "social-pro": {
+              "name": "Social Pro",
+              "setupFee": "Setup Fee: $299 / Pago Único",
+              "idealFor": "Empresas establecidas que buscan aumentar su engagement y construir una comunidad activa en redes sociales.",
+              "features": [
+                " Número de plataformas: 2",
+                " Plataformas incluidas: Instagram, Facebook, LinkedIn o Twitter",
+                " Publicaciones estáticas o animadas: 10 por mes",
+                " Historias por plataforma: 18 por mes",
+                " Gestión de comunidad: Interacción con otras páginas (2 horas al mes)",
+                " Auditoría de redes sociales",
+                " Gestión mensual de redes sociales",
+                " Calendario mensual de contenido",
+                " Creación mensual de contenido",
+                " Redacción mensual de textos para redes sociales (copywriting)",
+                " Carga de contenido en redes sociales",
+                " Optimización de perfiles sociales",
+                " Estrategia de marketing mensual personalizada",
+                " Gestor de cuenta designado"
+              ]
+            },
+            "social-max": {
+              "name": "Social Max",
+              "setupFee": "Setup Fee: $399 / Pago Único",
+              "idealFor": "Marcas que requieren una presencia dominante en redes sociales con contenido audiovisual de alta calidad y campañas publicitarias incluidas.",
+              "features": [
+                " Número de plataformas: 3",
+                " Plataformas incluidas: Instagram, Facebook, LinkedIn o Twitter",
+                " Publicaciones estáticas o animadas: 16 por mes",
+                " Historias por plataforma: 28 por mes",
+                " 4 reels / videos editados",
+                " Incluye una pauta 1 campaña redes sociales (configuración, diseño y publicación), la inversión de publicidad es pagada por el cliente",
+                " Gestión de comunidad: Interacción con otras páginas (4 horas al mes)",
+                " Auditoría de redes sociales",
+                " Gestión mensual de redes sociales",
+                " Calendario mensual de contenido",
+                " Creación mensual de contenido",
+                " Redacción mensual de textos para redes sociales (copywriting)",
+                " Carga de contenido en redes sociales",
+                " Optimización de perfiles sociales",
+                " Gestor de cuenta designado"
+              ]
+            }
+          }
+        },
+        "paid-ads": {
+          "title": "Publicidad Pagada - META ADS",
+          "description": "Campañas profesionales de publicidad en Meta (Facebook e Instagram).",
+          "period": "Mensual",
+          "plans": {
+            "ads-essential": {
+              "name": "Ads Essential",
+              "setupFee": "Setup Fee: $459 / Pago Único",
+              "idealFor": "Inversión en Ads menor a $2,000 USD/mes (pagada directamente a las plataformas)",
+              "features": [
+                " 1 Plataforma de Publicidad (Facebook, Instagram)",
+                " Configuración de cuenta publicitaria en Facebook o Instagram",
+                " 1 campaña Meta Ads",
+                " 3 anuncios configurados",
+                " Estrategia mensual de campañas",
+                " Reporte mensual de métricas",
+                " Configuración de objetivos y audiencias",
+                " Configuración demográfica",
+                " Configuración y monitoreo del presupuesto",
+                " Verificación de elegibilidad y aprobación de anuncios",
+                " Análisis de estadísticas de tráfico"
+              ]
+            },
+            "ads-growth": {
+              "name": "Ads Growth",
+              "setupFee": "Setup Fee: $659 / Pago Único",
+              "idealFor": "Inversión en Ads menor a $5,000 USD/mes (pagada directamente a las plataformas)",
+              "features": [
+                " 1 Plataforma de Publicidad (Facebook, Instagram)",
+                " Configuración de cuenta publicitaria en Facebook o Instagram",
+                " 3 campañas Meta Ads",
+                " 5 anuncios configurados",
+                " Estrategia mensual de campañas",
+                " Reporte mensual de métricas",
+                " Configuración de objetivos y audiencias",
+                " Configuración demográfica",
+                " Configuración y monitoreo del presupuesto",
+                " Verificación de elegibilidad y aprobación de anuncios",
+                " Análisis de estadísticas de tráfico"
+              ]
+            },
+            "ads-premium": {
+              "name": "Ads Premium",
+              "setupFee": "Setup Fee: $859 / Pago Único",
+              "idealFor": "Inversión en Ads menor a $10,000 USD/mes (pagada directamente a las plataformas)",
+              "features": [
+                " 1 Plataforma de Publicidad (Facebook, Instagram)",
+                " Configuración de cuenta publicitaria en Facebook o Instagram",
+                " Campañas ilimitadas en Meta Ads",
+                " Edición y producción de 1 reel para pauta",
+                " Optimización diaria",
+                " Estrategia mensual de campañas",
+                " Reporte mensual de métricas",
+                " Configuración avanzada de objetivos y audiencias",
+                " Configuración demográfica",
+                " Configuración y monitoreo del presupuesto",
+                " Verificación de elegibilidad y aprobación de anuncios",
+                " Análisis de estadísticas de tráfico"
+              ]
+            }
+          }
+        },
+        "seo": {
+          "title": "SEO - Posicionamiento en Google",
+          "description": "Posiciona tu sitio web en los primeros resultados de Google.",
+          "period": "Mensual",
+          "plans": {
+            "seo-essential": {
+              "name": "SEO Essential",
+              "setupFee": "Setup Fee: $629 / Pago Único",
+              "idealFor": "Negocios que desean comenzar a posicionarse en Google con una estrategia SEO sólida y palabras clave optimizadas.",
+              "features": [
+                "Auditoría Inicial",
+                "50 Palabras clave",
+                "Estructura web optimizada para SEO",
+                "Estrategia mensual de posicionamiento sólido",
+                "Configuración de Google Mi Negocio (GMB)",
+                "Reporte de métricas mensual",
+                "Construcción estratégica de enlaces"
+              ]
+            },
+            "seo-advanced": {
+              "name": "SEO Advanced",
+              "setupFee": "Setup Fee: $529 / Pago Único",
+              "idealFor": "Empresas competitivas que buscan dominar su nicho con contenido de blog mensual y estrategia SEO agresiva.",
+              "features": [
+                "Auditoría Inicial",
+                "85 Palabras clave",
+                "10 Blogs mensuales en web",
+                "Estructura web optimizada para SEO",
+                "Estrategia mensual de posicionamiento sólido",
+                "Configuración de Google Mi Negocio (GMB)",
+                "Reporte de métricas mensual",
+                "Construcción estratégica de enlaces"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "faq": {
+      "title": "",
+      "titleHighlight": "Preguntas",
+      "titleEnd": " Frecuentes",
+      "items": {
+        "presupuesto-meta": {
+          "question": "¿Cuál es el presupuesto mínimo recomendado para una campaña de publicidad en Meta (Facebook/Instagram)?",
+          "answer": "Recomendamos un presupuesto mínimo de $500-$1,000 USD mensuales para campañas efectivas en Meta Ads. Este monto permite al algoritmo de Meta recopilar datos suficientes para optimizar tus anuncios, realizar pruebas A/B y alcanzar a tu audiencia objetivo de manera consistente. Con presupuestos menores, la campaña puede tardar más en generar resultados medibles y limita las opciones de segmentación y optimización."
+        },
+        "resultados-tiempo": {
+          "question": "¿Cuánto tiempo tarda en verse resultados con una estrategia de marketing digital?",
+          "answer": "Los primeros indicadores de rendimiento suelen aparecer en 2-4 semanas, pero los resultados sólidos y consistentes generalmente se observan entre 3-6 meses. El marketing digital es un proceso continuo de optimización: los primeros 30 días se destinan a recopilar datos, los siguientes 60 días a ajustar y optimizar, y a partir del tercer mes es cuando se consolidan los resultados. La paciencia y el análisis constante son clave para el éxito a largo plazo."
+        },
+        "google-vs-meta": {
+          "question": "¿Es mejor invertir en Google Ads o en Meta Ads para mi negocio?",
+          "answer": "Depende de tus objetivos y tipo de negocio. Google Ads es ideal para captar demanda existente (personas que ya buscan tu producto/servicio), mientras que Meta Ads funciona mejor para generar demanda y crear awareness. Lo más efectivo suele ser una estrategia combinada: usar Google Ads para conversiones directas de alto intent y Meta Ads para construir audiencia, remarketing y engagement. Analizamos tu caso específico para determinar la mejor distribución de presupuesto entre ambas plataformas."
+        },
+        "roi-medicion": {
+          "question": "¿Cómo se mide el retorno de inversión (ROI) en marketing digital?",
+          "answer": "Medimos el ROI a través de múltiples métricas: costo por adquisición (CPA), valor del tiempo de vida del cliente (LTV), tasa de conversión, y retorno sobre inversión publicitaria (ROAS). Implementamos píxeles de seguimiento, configuramos conversiones en Analytics, y generamos reportes mensuales detallados que muestran exactamente cuántos leads, ventas o acciones valiosas generó cada peso invertido. La transparencia total en métricas es fundamental para demostrar el impacto real de cada campaña."
+        }
+      }
+    }
+  },
+  "custom": {
+    "meta": {
+      "title": "Desarrollo de Software Personalizado | Molokaih",
+      "description": "Transformamos tu visión en experiencias digitales excepcionales que cautivan a tu audiencia y hacen crecer tu negocio."
+    },
+    "hero": {
+      "titleBefore": "Desarrollo de",
+      "titleHighlight": "Software",
+      "titleAfter": "para escalar tu empresa",
+      "description": "Transformamos tu visión en experiencias digitales excepcionales que cautivan a tu audiencia y hacen crecer tu negocio.",
+      "btnServices": "Servicios",
+      "btnContact": "Contacto"
+    },
+    "whyInvest": {
+      "title": "Por qué",
+      "titleHighlight": "Invertir",
+      "titleEnd": "en Software Personalizado?",
+      "description": "Cada empresa tiene procesos únicos que no pueden resolverse completamente con herramientas genéricas. En Molokaih, diseñamos software a medida que se adapta a tu flujo de trabajo, automatiza tus operaciones y escala junto a tu negocio, garantizando una ventaja competitiva real y sostenible.",
+      "adaptabilidad": {
+        "title": "Adaptabilidad Total",
+        "description": "Software que se moldea a tus procesos específicos, no al revés. Cada función diseñada para tu flujo de trabajo único."
+      },
+      "automatizacion": {
+        "title": "Automatización Inteligente",
+        "description": "Elimina tareas repetitivas y libera tiempo valioso. Tu equipo enfocado en lo que realmente importa."
+      },
+      "escalabilidad": {
+        "title": "Escalabilidad Garantizada",
+        "description": "Crece sin límites. Software que evoluciona con tu negocio, agregando funcionalidades cuando las necesites."
+      }
+    },
+    "projects": {
+      "title": "Todo en una Sola Suite",
+      "titleHighlight": "Tecnológica",
+      "description": "Descubre algunos de los proyectos que transformaron ideas en soluciones de software funcionales y escalables",
+      "items": {
+        "gestion": {
+          "title": "Sistema de Gestión Empresarial",
+          "description": "Plataforma completa de administración y control de operaciones"
+        },
+        "logistica": {
+          "title": "Logística Empresarial",
+          "description": "Solución móvil para tracking y gestión de entregas en tiempo real"
+        },
+        "portal": {
+          "title": "Portal de Clientes",
+          "description": "Ecosistema digital para interacción y autogestión de usuarios"
+        }
+      }
+    },
+    "projectsMarketing": {
+      "title": "Transforma Tu Negocio con",
+      "titleHighlight": "Tecnología Inteligente",
+      "description": "Soluciones reales que impulsan el crecimiento, optimizan procesos y multiplican tus resultados. Descubre cómo convertimos desafíos en ventajas competitivas.",
+      "items": {
+        "erp": {
+          "title": "Sistemas de Gestión Completos",
+          "description": "Centraliza todo en un solo lugar: ventas, inventario, finanzas y clientes. Ahorra tiempo y toma decisiones más inteligentes.",
+          "cta": "Potencia tus operaciones"
+        },
+        "automation": {
+          "title": "Automatización de Procesos",
+          "description": "Elimina tareas repetitivas y enfócate en lo que importa. Aumenta la productividad hasta un 300% con automatización inteligente.",
+          "cta": "Automatiza y crece"
+        },
+        "dashboard": {
+          "title": "Dashboard Ejecutivo",
+          "description": "Visualiza el rendimiento de tu negocio en tiempo real. Métricas clave, KPIs y reportes automatizados para una toma de decisiones ágil y efectiva.",
+          "cta": "Monitorea tu negocio"
+        },
+        "analytics": {
+          "title": "Analytics Avanzado",
+          "description": "Dashboards interactivos con gráficas complejas, análisis predictivo y machine learning. Convierte datos en insights estratégicos para impulsar el crecimiento.",
+          "cta": "Analiza y predice"
+        }
+      }
+    },
+    "services": {
+      "title": "Nuestros",
+      "titleHighlight": "Servicios",
+      "titleEnd": "",
+      "description": "En Molokaih ofrecemos soluciones de software diseñadas para generar impacto real en tu empresa. Nos enfocamos en la innovación, la escalabilidad y eficiencia para acompañar tu crecimiento.",
+      "desarrolloMedida": {
+        "title": "Desarrollo de Software a Medida",
+        "description": "Creamos soluciones personalizadas que se adaptan perfectamente a tus procesos de negocio, optimizando cada flujo de trabajo y maximizando la eficiencia operativa."
+      },
+      "aplicaciones": {
+        "title": "Aplicaciones Web y Móviles",
+        "description": "Desarrollamos aplicaciones multiplataforma con tecnologías de última generación, garantizando rendimiento excepcional y experiencias de usuario intuitivas."
+      },
+      "integraciones": {
+        "title": "Integraciones y Automatizaciones",
+        "description": "Conectamos tus sistemas existentes y automatizamos procesos repetitivos, permitiendo que tu equipo se enfoque en tareas estratégicas de alto valor."
+      },
+      "consultoria": {
+        "title": "Consultoría Tecnológica",
+        "description": "Asesoramos en la elección de tecnologías adecuadas, arquitectura de software y estrategias de transformación digital para impulsar el crecimiento sostenible."
+      }
+    },
+    "benefits": {
+      "title": "Beneficios Clave de Trabajar con",
+      "titleHighlight": "Molokaih",
+      "description": "Elegir Molokaih significa asociarte con un equipo que entiende tanto la tecnología como la estrategia de negocios. Nuestro objetivo es construir herramientas que funcionen hoy y sigan siendo competitivas.",
+      "medida": {
+        "title": "Hecho a la Medida de tu Negocio",
+        "description": "Diseñamos cada solución desde cero, adaptándonos a tus procesos únicos. Sin plantillas genéricas, solo software que refleja tu visión y necesidades específicas."
+      },
+      "seguro": {
+        "title": "Seguro y Confiable",
+        "description": "Implementamos las mejores prácticas de seguridad en cada línea de código. Tu información y la de tus clientes protegida con los más altos estándares de la industria."
+      },
+      "integracion": {
+        "title": "Listo para Integración",
+        "description": "Nuestras soluciones se conectan sin fricciones con tus sistemas existentes. APIs robustas y documentación completa para una integración fluida y rápida."
+      }
+    },
+    "howWeWork": {
+      "title": "Cómo",
+      "titleHighlight": "Trabajamos"
+    },
+    "faq": {
+      "title": "",
+      "titleHighlight": "Preguntas",
+      "titleEnd": " Frecuentes",
+      "items": {
+        "tiempo": {
+          "question": "¿Cuánto tiempo toma desarrollar software personalizado?",
+          "answer": "El tiempo depende de la complejidad del proyecto. Una aplicación simple puede estar lista en 4-6 semanas, mientras que sistemas empresariales completos pueden tomar 3-6 meses. Durante la consulta inicial, definimos un cronograma realista basado en tus necesidades específicas."
+        },
+        "integracion": {
+          "question": "¿Pueden integrar el software con mis herramientas existentes?",
+          "answer": "Sí. Nos especializamos en construir integraciones con CRMs, ERPs, APIs y otras herramientas empresariales para optimizar los flujos de trabajo y garantizar que todos tus sistemas funcionen en armonía."
+        },
+        "cloud": {
+          "question": "¿También ofrecen soluciones basadas en la nube?",
+          "answer": "Absolutamente. Desarrollamos e implementamos soluciones cloud-native en plataformas como AWS, Google Cloud y Azure. Esto garantiza escalabilidad, seguridad y acceso desde cualquier lugar, reduciendo costos de infraestructura."
+        },
+        "empresas": {
+          "question": "¿Qué tipo de empresas se benefician del software personalizado?",
+          "answer": "Cualquier empresa con procesos únicos o necesidades específicas que las herramientas genéricas no pueden cubrir. Desde startups que necesitan un MVP hasta empresas establecidas que buscan automatización avanzada o ventajas competitivas a través de tecnología."
+        },
+        "soporte": {
+          "question": "¿Ofrecen soporte posterior al lanzamiento?",
+          "answer": "Sí. Ofrecemos planes de soporte y mantenimiento continuo que incluyen actualizaciones, corrección de bugs, optimizaciones de rendimiento y nuevas funcionalidades. Tu software siempre estará actualizado y funcionando al máximo."
+        }
+      }
+    }
+  },
+  "servicesCards": {
+    "webDev": {
+      "title": "Desarrollo Web",
+      "description": "Transforma tu visión en plataformas digitales poderosas. Construimos sitios web ultra-rápidos optimizados para SEO y aplicaciones web escalables que impulsan conversiones, mejoran la experiencia de usuario y posicionan tu marca como líder de la industria."
+    },
+    "design": {
+      "title": "Software Personalizado",
+      "description": "Libérate de las soluciones genéricas. Desarrollamos software a medida diseñado específicamente para tus flujos de trabajo únicos, automatizamos procesos complejos y te damos la ventaja competitiva que los productos estándar simplemente no pueden ofrecer."
+    },
+    "marketing": {
+      "title": "Marketing Digital",
+      "description": "Deja de desperdiciar presupuesto publicitario. Nuestras estrategias basadas en datos y campañas expertas de Google Ads generan leads calificados, maximizan el ROI y convierten tu inversión en marketing en crecimiento de ingresos medible mes tras mes."
+    },
+    "automation": {
+      "title": "Automatización de Procesos",
+      "description": "Recupera horas cada día. Automatizamos tareas repetitivas, optimizamos operaciones con chatbots potenciados por IA y mejoramos tus flujos de trabajo para que tu equipo se enfoque en lo que realmente importa—hacer crecer tu negocio."
+    }
+  },
+  "whyChooseUs": {
+    "item1": {
+      "title": "Identidad de marca profesional",
+      "description": "Creamos software personalizado que se adapta perfectamente a las necesidades únicas de tu negocio, escalable y con las últimas tecnologías del mercado."
+    },
+    "item2": {
+      "title": "Gestión y estrategia en redes sociales",
+      "description": "Estrategias de marketing digital orientadas a resultados medibles. Aumentamos tu ROI con campañas optimizadas en Google Ads, redes sociales y SEO."
+    },
+    "item3": {
+      "title": "Publicidad digital estratégica",
+      "description": "Diseñamos y ejecutamos campañas de publicidad online en Google Ads, redes sociales y otros canales, para maximizar tu alcance, generar leads y convertir clientes."
+    },
+    "item4": {
+      "title": "Automatización de procesos digitales",
+      "description": "Optimizamos y automatizamos tus procesos de negocio para ahorrar tiempo, reducir costos y eliminar errores. Tecnología que trabaja por ti las 24/7."
+    },
+    "item5": {
+      "title": "Desarrollo de software personalizado",
+      "description": "Creamos software personalizado que se adapta perfectamente a las necesidades únicas de tu negocio, escalable y con las últimas tecnologías del mercado."
+    }
+  },
+  "timeline": {
+    "step1": {
+      "title": "Entendiendo tus necesidades",
+      "description": "Nos reunimos contigo para comprender a fondo tu negocio, objetivos y desafíos. Esta fase es crucial para alinear nuestra estrategia con tus expectativas y metas."
+    },
+    "step2": {
+      "title": "Planificación estratégica",
+      "description": "Desarrollamos un plan detallado que incluye cronogramas, recursos y tecnologías a utilizar, asegurando una ejecución eficiente y efectiva."
+    },
+    "step3": {
+      "title": "Diseño y prototipado",
+      "description": "Creamos wireframes y prototipos interactivos para visualizar la estructura, flujo y experiencia de usuario, asegurando que cada elemento esté alineado con tus objetivos y expectativas."
+    },
+    "step4": {
+      "title": "Desarrollo e implementación",
+      "description": "Nuestros desarrolladores y diseñadores trabajan en conjunto para construir la solución, realizando pruebas continuas para garantizar calidad y funcionalidad en cada etapa del proceso."
+    },
+    "step5": {
+      "title": "Pruebas y optimización",
+      "description": "Realizamos pruebas exhaustivas para identificar y corregir cualquier problema, optimizando el rendimiento y la experiencia del usuario antes del lanzamiento."
+    },
+    "step6": {
+      "title": "Revisión y refinamiento",
+      "description": "Recopilamos tu feedback y realizamos ajustes necesarios para asegurar que el producto final cumpla con tus expectativas y objetivos."
+    },
+    "step7": {
+      "title": "Lanzamiento y soporte continuo",
+      "description": "Lanzamos tu proyecto y monitoreamos resultados, brindando soporte continuo y mejoras basadas en datos reales."
+    }
+  },
+  "common": {
+    "learnMore": "Saber Más",
+    "readMore": "Leer Más",
+    "viewAll": "Ver Todo",
+    "backHome": "Volver al Inicio",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "getStarted": "Comenzar",
+    "viewProjects": "Ver Proyectos",
+    "viewProject": "Ver proyecto",
+    "priceDisclaimer": "Los precios anteriormente mencionados son expresados en dólares canadienses y no incluyen HST",
+    "features": "Características",
+    "whatsappCTA": "¿Listo para trabajar con nuestro equipo?",
+    "whatsappButton": "Hablemos por WhatsApp"
+  },
+  "blog": {
+    "meta": {
+      "title": "Blog | Molokaih - Artículos sobre Desarrollo y Tecnología",
+      "description": "Descubre artículos, guías y tutoriales sobre desarrollo web, diseño, y las últimas tendencias en tecnología."
+    },
+    "title": "Últimos",
+    "titleHighlight": "Artículos",
+    "noArticles": "No hay artículos en esta categoría",
+    "categories": {
+      "Automatización de Procesos": "Automatización de Procesos",
+      "Agencia Digital": "Agencia Digital",
+      "Diseño web moderno": "Diseño web moderno",
+      "Empresa de diseño web": "Empresa de diseño web",
+      "Software a medida": "Software a medida",
+      "Agencia de marketing de rendimiento": "Agencia de marketing de rendimiento",
+      "Agencia Google Ads": "Agencia Google Ads",
+      "Todos": "Todos",
+      "Sin categoría": "Sin categoría"
+    }
+  },
+  "ariaLabels": {
+    "automationServices": "Servicios de automatización",
+    "whyChooseAutomation": "Por qué elegir nuestras soluciones",
+    "howWeWork": "Cómo trabajamos",
+    "whyInvestCustom": "Por qué invertir en software personalizado",
+    "teamSection": "El equipo detrás de cada solución",
+    "missionSection": "Misión de Molokaih",
+    "automationShowcase": "Automatizaciones showcase",
+    "customAssistant": "Asistente personalizado",
+    "automationFaq": "Preguntas frecuentes sobre automatizaciones",
+    "customFaq": "Preguntas frecuentes sobre software personalizado",
+    "customBenefits": "Beneficios clave de trabajar con Molokaih",
+    "customServices": "Servicios de software personalizado",
+    "customProjects": "Proyectos de software personalizado",
+    "aboutValues": "Valores de Molokaih",
+    "contactForm": "Formulario de contacto",
+    "faqSection": "Preguntas frecuentes",
+    "marketingPortfolio": "Portfolio de Marketing",
+    "marketingServices": "Servicios de Marketing",
+    "marketingHero": "Hero de Marketing",
+    "aboutHero": "Hero de About",
+    "mainHero": "Hero principal"
+  },
+  "testimonials": {
+    "title": "Más de 150 empresas han confiado en nosotros para hacer crecer su negocio.",
+    "subtitle": "Descubre cómo nuestro trabajo ha marcado la diferencia para las empresas.",
+    "1": {
+      "name": "Оксана Роздорожная",
+      "testimonial": "¡Estoy muy contento con mi experiencia con Molokaih! Un equipo profesional que responde con rapidez, se comunica con claridad y ofrece resultados tangibles. ¡Lo recomiendo ampliamente!"
+    },
+    "2": {
+      "name": "Camila Torres",
+      "testimonial": "Su trabajo superó nuestras expectativas. El equipo es creativo, rápido y muy profesional."
+    },
+    "3": {
+      "name": "Danel Manzanares",
+      "testimonial": "Molokaih ha sido un verdadero socio para Smart Cap, colaborando en la materialización de una plataforma digital verdaderamente diferenciada que ha revolucionado completamente nuestra experiencia estudiantil."
+    },
+    "4": {
+      "name": "Hilla Almog",
+      "testimonial": "Si está buscando una empresa de marketing digital que realmente cumpla sus objetivos y se sienta como una verdadera extensión de su equipo, le recomiendo encarecidamente Molokaih."
+    },
+    "5": {
+      "name": "Martín Herrera",
+      "testimonial": "Nos ayudaron a renovar completamente nuestro sitio web. No solo se ve mejor, también carga más rápido y convierte mucho más. El impacto en nuestras ventas fue inmediato."
+    },
+    "6": {
+      "name": "Nico Veinneau",
+      "testimonial": "Molokaih es una gran empresa en general. Sabe lo que hace y puede ayudarle en todo lo que necesite. Usted no será decepcionado con los servicios. Si usted está indeciso con otras empresas, no hay necesidad de aquí."
+    },
+    "7": {
+      "name": "Julián Ríos",
+      "testimonial": "Tenía un problema serio con la gestión de leads. Molokaih implementó una solución automatizada que me permitió responder al instante y mejorar la conversión."
+    },
+    "8": {
+      "name": "Valeria Castro",
+      "testimonial": "Nuestra presencia en redes era nula. Con la ayuda de Molokaih, pasamos de cero a tener una comunidad activa y comprometida en menos de tres meses."
+    },
+    "9": {
+      "name": "Christosch",
+      "testimonial": "La atención que recibí fue muy buena, un servicio muy profesional y proactivo."
+    },
+    "10": {
+      "name": "Agustina León",
+      "testimonial": "El rediseño que hicieron de nuestra web no solo mejoró el aspecto visual, también posicionó mejor en Google. Subimos al top 3 en semanas."
+    },
+    "11": {
+      "name": "Alena Balashova",
+      "testimonial": "Trabajamos con Molokaih CA para rediseñar el sitio web de nuestra empresa, y la experiencia superó todas las expectativas. Desde la primera consulta hasta el lanzamiento final, el equipo fue profesional, innovador y altamente receptivo. Recomiendo Molokaih CA a cualquiera que busque expertos en tecnología web fiables y cualificados."
+    },
+    "12": {
+      "name": "Mariana Vázquez",
+      "testimonial": "Lo que más valoro de trabajar con Molokaih es que no venden soluciones genéricas. Escucharon mis necesidades y entregaron justo lo que necesitábamos."
+    }
+  },
+  "PrivacyPolicy": {
+    "title": "Política de Privacidad",
+    "effectiveDate": "Fecha Efectiva: 13/07/2023",
+    "paragraphOne": "En Molokaih LLC, estamos comprometidos con proteger tu privacidad y asegurar la transparencia en cómo manejamos tu información personal. Esta Política de Privacidad explica qué datos recopilamos, cómo los usamos y los derechos que tienes con respecto a tu información. Nuestro compromiso con la privacidad está guiado por regulaciones internacionales, incluyendo el Reglamento General de Protección de Datos (GDPR), la Ley de Privacidad del Consumidor de California (CCPA), la Lei Geral de Proteção de Dados (LGPD - Brasil), y otros estándares globales de privacidad.",
+    "paragraphTwo": "Al utilizar nuestros servicios, reconoces que has leído y comprendido esta Política de Privacidad y aceptas las prácticas descritas en ella. Si no estás de acuerdo con esta política, por favor no uses nuestros servicios.",
+    "sectionOne": {
+      "title": "1. Información que Recopilamos",
+      "text": "Recopilamos datos personales de dos maneras principales:",
+      "pointOne": "Información que Proporcionas: Cuando completas formularios, te suscribes a actualizaciones o te relacionas con nosotros para consultas de negocios, podemos recopilar detalles como tu nombre, correo electrónico, número de teléfono e información de la empresa.",
+      "pointTwo": "Datos Recopilados Automáticamente: Cuando visitas nuestro sitio web, recopilamos información como tu dirección IP, tipo de navegador, detalles del dispositivo y comportamiento de navegación utilizando cookies y tecnologías similares.",
+      "pointThree": "Análisis de Uso: Analizamos cómo interactúas con nuestros servicios para mejorar la experiencia del usuario, identificar tendencias y mejorar nuestras ofertas.",
+      "pointFour": "Registros de Comunicación: Podemos retener registros de correspondencia, solicitudes de soporte y comentarios que nos proporciones.",
+      "pointFive": "Información de Pago: Cuando realizas transacciones, recopilamos los detalles de pago necesarios a través de procesadores de pago seguros de terceros.",
+      "note": "No recopilamos intencionalmente información personal de menores de 18 años. Si eres padre o tutor y crees que tu hijo nos ha proporcionado información personal, contáctanos inmediatamente."
+    },
+    "sectionTwo": {
+      "title": "2. Propósito y Base Legal para Procesar tus Datos",
+      "text": "Usamos tu información para los siguientes propósitos:",
+      "pointOne": "Entrega de Servicios: Para proporcionar, mantener y mejorar nuestros servicios digitales eficientemente.",
+      "pointTwo": "Comunicación: Para enviar actualizaciones, responder consultas y ofrecer promociones de marketing relevantes (cuando aplica).",
+      "pointThree": "Análisis y Seguridad: Para analizar la participación, mantener la seguridad de la plataforma y cumplir con requisitos regulatorios.",
+      "pointFour": "Compartir con Terceros: No vendemos datos personales. Solo los compartimos con socios confiables esenciales para la prestación de servicios (procesadores de pago, proveedores de análisis).",
+      "pointFive": "Base Legal: Procesamos datos basados en interés legítimo, obligaciones contractuales, cumplimiento legal y consentimiento explícito para actividades de marketing.",
+      "note": "Tienes derecho a retirar tu consentimiento para comunicaciones de marketing en cualquier momento haciendo clic en el enlace de cancelación de suscripción en nuestros correos o contactándonos directamente en privacy@molokaih.com."
+    },
+    "sectionThree": {
+      "title": "3. Retención de Datos y Medidas de Seguridad",
+      "text": "Priorizamos la seguridad y gestión adecuada de tus datos:",
+      "pointOne": "Retención de Datos: Solo retenemos tus datos durante el tiempo necesario para cumplir con los propósitos descritos en esta política. Después del período de retención, aseguramos la eliminación segura o anonimización.",
+      "pointTwo": "Medidas de Seguridad: Implementamos cifrado fuerte, controles de acceso y auditorías de seguridad regulares para proteger tus datos de accesos no autorizados o violaciones.",
+      "pointThree": "Transferencias Internacionales: Cuando los datos se transfieren entre jurisdicciones, aseguramos el cumplimiento de estándares globales de privacidad utilizando Cláusulas Contractuales Estándar y Acuerdos de Procesamiento de Datos.",
+      "pointFour": "Tus Derechos: Tienes el derecho de acceder, modificar o eliminar tus datos personales, restringir el procesamiento o optar por no recibir comunicaciones de marketing en cualquier momento.",
+      "pointFive": "Ejercer tus Derechos: Para ejercer estos derechos, contáctanos en privacy@molokaih.com.",
+      "note": "Aunque implementamos medidas de seguridad estándar de la industria, ningún método de transmisión por internet es 100% seguro. Trabajamos continuamente para mejorar nuestras prácticas de seguridad y respondemos rápidamente a cualquier incidente de seguridad potencial."
+    },
+    "sectionFour": {
+      "title": "4. Enlaces de Terceros y Actualizaciones de Política",
+      "text": "Información importante sobre enlaces externos y cambios en la política:",
+      "pointOne": "Enlaces de Terceros: Nuestro sitio web puede contener enlaces a sitios externos. Nos asociamos solo con organizaciones confiables, pero recomendamos revisar sus políticas de privacidad antes de compartir datos personales.",
+      "pointTwo": "Actualizaciones de Política: Podemos actualizar esta Política de Privacidad periódicamente para reflejar cambios en nuestras prácticas o requisitos legales.",
+      "pointThree": "Notificación: Cualquier cambio significativo será comunicado a través de nuestro sitio web con una fecha efectiva revisada.",
+      "pointFour": "Aceptación: El uso continuado de nuestros servicios después de las actualizaciones constituye la aceptación de la política revisada.",
+      "note": "Te recomendamos revisar esta Política de Privacidad periódicamente para mantenerte informado sobre cómo protegemos tu información. La fecha de 'Última Actualización' en la parte inferior de esta página indica cuándo se revisó por última vez la política."
+    },
+    "sectionFive": {
+      "title": "5. Ley Aplicable y Jurisdicción",
+      "text": "Marco legal y resolución de disputas:",
+      "pointOne": "Ley Aplicable: Esta Política de Privacidad se rige por las leyes de Delaware, Estados Unidos de América.",
+      "pointTwo": "Cumplimiento Internacional: Adherimos a las regulaciones internacionales de protección de datos aplicables incluyendo GDPR (UE), CCPA (California) y LGPD (Brasil).",
+      "pointThree": "Jurisdicción: Cualquier disputa que surja de esta política será resuelta en los tribunales de Delaware, EE.UU.",
+      "pointFour": "Jurisdicción Alternativa: Las disputas también pueden resolverse en la jurisdicción apropiada según lo requiera la ley aplicable.",
+      "pointFive": "Actualizaciones Legales: Monitoreamos continuamente los cambios en las leyes de privacidad para asegurar el cumplimiento continuo.",
+      "note": "Si te encuentras fuera de los Estados Unidos, ten en cuenta que tu información será transferida, almacenada y procesada en los Estados Unidos donde se encuentran nuestros servidores."
+    },
+    "paragraphThree": {
+      "text": "Si tienes alguna pregunta sobre nuestras prácticas de privacidad o deseas ejercer tus derechos, por favor contáctanos en privacy@molokaih.com."
+    },
+    "lastUpdated": "Última Actualización: 7 de marzo de 2025"
+  },
+  "TermsOfUse": {
+    "title": "Términos de Uso",
+    "effectiveDate": "Fecha Efectiva: 13/07/2023",
+    "paragraphOne": "Bienvenido a Molokaih LLC ('Molokaih', 'nosotros', 'nuestro' o 'nos'). Estos Términos de Uso rigen tu acceso y uso de nuestro sitio web ('Sitio Web') y servicios. Al acceder o utilizar nuestro Sitio Web, aceptas cumplir con estos Términos. Si no estás de acuerdo, por favor abstente de usar nuestros servicios.",
+    "sectionOne": {
+      "title": "1. Uso de Nuestro Sitio Web y Servicios",
+      "text": "Molokaih proporciona soluciones digitales, incluyendo desarrollo de software, servicios web y consultoría. Puedes utilizar nuestro Sitio Web y servicios solo para propósitos legales y de acuerdo con estos Términos. Aceptas no:",
+      "pointOne": "Violar ninguna ley o regulación aplicable.",
+      "pointTwo": "Interferir con el funcionamiento adecuado de nuestro Sitio Web.",
+      "pointThree": "Usar el Sitio Web para actividades fraudulentas o dañinas.",
+      "pointFour": "Copiar, modificar o distribuir contenido del Sitio Web sin autorización.",
+      "note": "Nos reservamos el derecho de suspender o terminar el acceso a nuestros servicios si detectamos cualquier violación de estos Términos o sospechamos actividad fraudulenta."
+    },
+    "sectionTwo": {
+      "title": "2. Derechos de Propiedad Intelectual",
+      "text": "Todo el contenido, marcas comerciales, logotipos y propiedad intelectual mostrados en el Sitio Web son propiedad exclusiva de Molokaih o sus licenciantes. No puedes usar, copiar, reproducir o distribuir ningún contenido sin consentimiento previo por escrito de nosotros. Esto incluye, pero no se limita a:",
+      "pointOne": "Contenido textual, gráfico y audiovisual del sitio web.",
+      "pointTwo": "Código fuente, diseño y estructura del sitio web.",
+      "pointThree": "Logotipos, marcas registradas y elementos de branding.",
+      "pointFour": "Documentación técnica y materiales de consultoría.",
+      "pointFive": "Cualquier software, herramienta o aplicación desarrollada por Molokaih.",
+      "note": "Si deseas utilizar nuestro contenido con fines comerciales, contáctanos en info@molokaih.com para discutir acuerdos de licencia."
+    },
+    "sectionThree": {
+      "title": "3. Enlaces y Servicios de Terceros",
+      "text": "Nuestro Sitio Web puede contener enlaces a sitios web o servicios de terceros con fines informativos. Es importante comprender los siguientes aspectos:",
+      "pointOne": "Independencia de Terceros: Molokaih no es responsable del contenido, políticas o prácticas de sitios de terceros.",
+      "pointTwo": "Riesgo del Usuario: Acceder a sitios externos es bajo tu propio riesgo y responsabilidad.",
+      "pointThree": "Revisión de Políticas: Te recomendamos revisar sus términos y políticas de privacidad antes de interactuar con ellos.",
+      "pointFour": "Sin Respaldo: Los enlaces a sitios de terceros no constituyen un respaldo por parte de Molokaih.",
+      "pointFive": "Limitación de Responsabilidad: No somos responsables de daños o pérdidas resultantes del uso de servicios de terceros.",
+      "note": "Nos esforzamos por asociarnos solo con entidades confiables, pero no podemos garantizar la seguridad o exactitud de sitios externos."
+    },
+    "sectionFour": {
+      "title": "4. Descargos de Responsabilidad y Limitación de Responsabilidad",
+      "text": "Molokaih proporciona su Sitio Web y servicios 'tal cual' y 'según disponibilidad'. No garantizamos acceso ininterrumpido, precisión o rendimiento libre de errores. En la máxima medida permitida por la ley, Molokaih rechaza responsabilidad por:",
+      "pointOne": "Cualquier daño directo, indirecto o incidental que surja del uso de nuestro Sitio Web.",
+      "pointTwo": "Cualquier error, omisión o inexactitud en el contenido.",
+      "pointThree": "Cualquier acceso no autorizado a nuestros servidores o datos.",
+      "note": "Algunas jurisdicciones no permiten limitaciones de responsabilidad. En tales casos, nuestra responsabilidad estará limitada al máximo permitido por la ley aplicable."
+    },
+    "sectionFive": {
+      "title": "5. Cambios a Estos Términos",
+      "text": "Nos reservamos el derecho de actualizar estos Términos en cualquier momento para reflejar cambios en nuestras prácticas o requisitos legales. Es importante que comprendas:",
+      "pointOne": "Derecho de Modificación: Podemos modificar estos Términos sin previo aviso individual.",
+      "pointTwo": "Publicación de Cambios: Cualquier modificación será publicada en esta página con una 'Fecha Efectiva' revisada.",
+      "pointThree": "Notificación: Los cambios significativos serán comunicados a través de nuestro sitio web o por correo electrónico.",
+      "pointFour": "Aceptación Implícita: El uso continuado de nuestro Sitio Web después de las actualizaciones constituye la aceptación de los Términos revisados.",
+      "pointFive": "Revisión Periódica: Te recomendamos revisar estos Términos periódicamente para estar informado de cualquier cambio.",
+      "note": "Si no estás de acuerdo con los Términos modificados, debes dejar de usar nuestros servicios inmediatamente. Tu uso continuado después de la publicación de cambios indica tu aceptación de los nuevos Términos."
+    },
+    "sectionSix": {
+      "title": "6. Ley Aplicable y Jurisdicción",
+      "text": "Estos Términos de Uso se rigen por las leyes de Delaware, EE.UU. Es importante comprender los siguientes aspectos legales:",
+      "pointOne": "Ley Aplicable: Estos Términos se rigen por las leyes de Delaware, Estados Unidos de América.",
+      "pointTwo": "Cumplimiento Internacional: Adherimos a las regulaciones internacionales aplicables según tu ubicación.",
+      "pointThree": "Jurisdicción: Cualquier disputa será resuelta en los tribunales de Delaware, EE.UU.",
+      "pointFour": "Jurisdicción Alternativa: Las disputas también pueden resolverse en la jurisdicción apropiada según lo requiera la ley aplicable.",
+      "pointFive": "Resolución de Disputas: Nos comprometemos a resolver disputas de manera justa y de acuerdo con la ley aplicable.",
+      "note": "Si te encuentras fuera de los Estados Unidos, ten en cuenta que al usar nuestros servicios, aceptas que cualquier disputa legal se regirá por las leyes de Delaware y se resolverá en sus tribunales, a menos que la ley local requiera lo contrario."
+    },
+    "paragraphThree": {
+      "text": "Si tienes alguna pregunta sobre estos Términos, por favor contáctanos en privacy@molokaih.com."
+    },
+    "lastUpdated": "Última Actualización: 7 de marzo de 2025"
+  },
+  "CookiesPolicy": {
+    "title": "Política de Cookies",
+    "effectiveDate": "Fecha Efectiva: 13/07/2023",
+    "paragraphOne": "En Molokaih LLC ('Molokaih', 'nosotros', 'nuestro' o 'nos'), estamos comprometidos con la transparencia y la protección de tu privacidad. Esta Política de Cookies explica qué son las cookies, cómo las usamos y cómo puedes gestionar tus preferencias. Al usar nuestro sitio web, aceptas el uso de cookies de acuerdo con esta política.",
+    "paragraphTwo": "Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo cuando visitas un sitio web. Nos ayudan a mejorar tu experiencia, recordar tus preferencias y analizar cómo utilizas nuestros servicios.",
+    "sectionOne": {
+      "title": "1. ¿Por Qué Usamos Cookies?",
+      "text": "Usamos cookies para:",
+      "pointOne": "Asegurar el funcionamiento adecuado de nuestro sitio web.",
+      "pointTwo": "Mejorar la experiencia del usuario recordando preferencias.",
+      "pointThree": "Analizar el tráfico del sitio web y el comportamiento del usuario.",
+      "pointFour": "Proporcionar contenido y publicidad personalizados.",
+      "pointFive": "Mejorar la seguridad y prevenir fraudes.",
+      "note": "El uso de cookies nos permite proporcionar servicios más personalizados y mejorar continuamente la experiencia del usuario en nuestro sitio web.",
+      "points": [
+        "Asegurar el funcionamiento adecuado de nuestro sitio web.",
+        "Mejorar la experiencia del usuario recordando preferencias.",
+        "Analizar el tráfico del sitio web y el comportamiento del usuario.",
+        "Proporcionar contenido y publicidad personalizados.",
+        "Mejorar la seguridad y prevenir fraudes."
+      ]
+    },
+    "sectionTwo": {
+      "title": "2. Tipos de Cookies que Usamos",
+      "text": "Usamos los siguientes tipos de cookies:",
+      "pointOne": "Cookies Estrictamente Necesarias: Esenciales para la funcionalidad del sitio web, permitiéndote navegar y usar características de forma segura. Estas no pueden ser desactivadas.",
+      "pointTwo": "Cookies de Rendimiento: Nos ayudan a entender cómo los visitantes interactúan con nuestro sitio recopilando datos anónimos para mejorar el rendimiento.",
+      "pointThree": "Cookies de Funcionalidad: Almacenan preferencias del usuario (idioma, región, configuración de visualización) para mejorar la experiencia de navegación.",
+      "pointFour": "Cookies de Publicidad: Usadas para entregar anuncios relevantes basados en tus hábitos de navegación y preferencias.",
+      "pointFive": "Cookies de Análisis: Nos permiten analizar el tráfico y el comportamiento del usuario para optimizar la funcionalidad del sitio web y los servicios.",
+      "note": "Algunas cookies son establecidas por servicios de terceros que aparecen en nuestras páginas. Puedes cambiar tus preferencias en cualquier momento a través de la configuración de tu navegador.",
+      "cookieTypes": {
+        "strictlyNecessary": "Cookies Estrictamente Necesarias: Esenciales para la funcionalidad del sitio web, permitiéndote navegar y usar características de forma segura. Estas no pueden ser desactivadas.",
+        "performance": "Cookies de Rendimiento: Nos ayudan a entender cómo los visitantes interactúan con nuestro sitio recopilando datos anónimos para mejorar el rendimiento.",
+        "functionality": "Cookies de Funcionalidad: Almacenan preferencias del usuario (idioma, región, configuración de visualización) para mejorar la experiencia de navegación.",
+        "advertising": "Cookies de Publicidad: Usadas para entregar anuncios relevantes basados en tus hábitos de navegación y preferencias.",
+        "analytics": "Cookies de Análisis: Nos permiten analizar el tráfico y el comportamiento del usuario para optimizar la funcionalidad del sitio web y los servicios."
+      }
+    },
+    "sectionThree": {
+      "title": "3. Gestión de Cookies",
+      "text": "Puedes controlar y gestionar las cookies a través de la configuración de tu navegador. La mayoría de los navegadores te permiten:",
+      "pointOne": "Bloquear o eliminar cookies.",
+      "pointTwo": "Recibir notificaciones antes de que se almacene una cookie.",
+      "pointThree": "Ajustar preferencias para diferentes tipos de cookies.",
+      "pointFour": "Ver qué cookies están activas en tu navegador.",
+      "pointFive": "Eliminar cookies específicas o todas a la vez.",
+      "points": [
+        "Bloquear o eliminar cookies.",
+        "Recibir notificaciones antes de que se almacene una cookie.",
+        "Ajustar preferencias para diferentes tipos de cookies."
+      ],
+      "note": "Si eliges desactivar las cookies, algunas partes de nuestro sitio web pueden no funcionar correctamente.",
+      "instructions": {
+        "chrome": "Google Chrome: Gestionar cookies en Chrome",
+        "firefox": "Mozilla Firefox: Gestionar cookies en Firefox",
+        "safari": "Safari: Gestionar cookies en Safari",
+        "edge": "Microsoft Edge: Gestionar cookies en Edge"
+      }
+    },
+    "sectionFour": {
+      "title": "4. Actualizaciones a Esta Política",
+      "text": "Podemos actualizar esta Política de Cookies de vez en cuando para reflejar cambios en requisitos legales o en cómo usamos las cookies. Es importante que comprendas:",
+      "pointOne": "Derecho de Actualización: Podemos modificar esta política en cualquier momento sin previo aviso individual.",
+      "pointTwo": "Publicación de Cambios: Cualquier actualización será publicada en esta página con una fecha efectiva revisada.",
+      "pointThree": "Notificación: Los cambios significativos serán comunicados de manera visible en nuestro sitio web.",
+      "pointFour": "Aceptación Continuada: Tu uso continuado de nuestro sitio web después de las modificaciones constituye la aceptación de la política revisada.",
+      "pointFive": "Revisión Periódica: Te recomendamos revisar esta política regularmente para mantenerte informado sobre cómo usamos las cookies.",
+      "note": "Si no estás de acuerdo con los cambios en esta política, puedes ajustar la configuración de cookies de tu navegador o dejar de usar nuestro sitio web. La fecha de 'Última Actualización' al final de esta página indica cuándo se revisó por última vez la política."
+    },
+    "sectionFive": {
+      "title": "5. Contáctanos",
+      "text": "Si tienes alguna pregunta sobre nuestro uso de cookies, estamos aquí para ayudarte. Puedes contactarnos a través de:",
+      "pointOne": "Correo Electrónico: privacy@molokaih.com para consultas sobre cookies y privacidad.",
+      "pointTwo": "Tiempo de Respuesta: Respondemos todas las consultas dentro de 48 horas hábiles.",
+      "pointThree": "Derechos del Usuario: Puedes solicitar información sobre qué cookies están activas en tu sesión.",
+      "pointFour": "Solicitudes de Eliminación: Podemos guiarte sobre cómo eliminar o gestionar cookies en tu navegador.",
+      "pointFive": "Asistencia Técnica: Nuestro equipo puede ayudarte con cualquier problema técnico relacionado con cookies.",
+      "note": "Tu privacidad es importante para nosotros. Tratamos todas las consultas con confidencialidad y nos comprometemos a proporcionar respuestas claras y útiles sobre nuestras prácticas de cookies."
+    },
+    "paragraphThree": {
+      "text": "Gracias por tomarte el tiempo de leer nuestra Política de Cookies. Al continuar navegando en nuestro sitio web, aceptas el uso de cookies según se describe en esta política."
+    },
+    "lastUpdated": "Última Actualización: 7 de marzo de 2025"
+  }
+}
